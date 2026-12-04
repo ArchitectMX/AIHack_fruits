@@ -1,0 +1,16 @@
+.DS_Store
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+/data/
+/weights/
+/runs/
+/uploads/
+*.pt
+*.db
+*.db-*
+*.sqlite*
