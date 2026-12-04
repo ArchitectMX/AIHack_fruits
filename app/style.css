@@ -1,32 +1,36 @@
-.block-container {max-width: 1240px; padding: 2.8rem 3rem 4rem;}
-[data-testid="stHeader"] {background: transparent;}
-.st-key-top {border-bottom: 1px solid #d4dacf; padding-bottom: 1rem;}
-.brand {display:flex; align-items:center; gap:10px; font-size:26px; font-weight:750; letter-spacing:-1px;}
-.brand i {display:inline-block; width:41px; height:24px; transform:rotate(-22deg);
-    background:repeating-conic-gradient(from 90deg at 50% 0%, #ff9739 0deg 32deg, #fff1b3 32deg 36deg);
-    border-radius:0 0 40px 40px; border:3px solid #ec6919; box-shadow:inset 0 -2px #fff1b3; border-top:none;}
-h1 {letter-spacing:-1.6px !important; font-size:2.35rem !important; padding:0 !important;}
-.demo {display:flex; align-items:center; gap:12px; color:#62471b; font-size:15px;}
-.demo b {background:#fbe6b4; border-radius:30px; padding:4px 13px;}
-.st-key-photo, .st-key-intake, .st-key-journal {background:#fff; border-radius:18px; padding:20px;}
-.st-key-photo img {max-height:520px; object-fit:contain; border-radius:10px;}
-.file, .fruit, .total {display:flex; align-items:center; gap:10px;}
-.file {justify-content:space-between; color:#586c64; font-size:14px;}
-.file span:first-child {overflow-wrap:anywhere;}
-.file span:last-child {white-space:nowrap;}
-.total {justify-content:space-between; font-weight:650; font-size:20px; padding-bottom:6px;}
-.total strong {font-size:33px; letter-spacing:-1px;}
-.total small, .fruit small {font-size:14px; font-weight:400; color:#60716a; letter-spacing:0;}
-.fruit {border-top:1px solid #ebede7; padding:10px 0; font-weight:550;}
-.fruit b {margin-left:auto; font-size:19px;}
-.fruit i {width:11px; height:11px; border-radius:50%;}
-@media (max-width:720px) {
-    .block-container {padding:3.25rem 1rem;}
-    .st-key-photo, .st-key-intake, .st-key-journal {padding:14px;}
-    .demo {align-items:start;}
-}
-.st-key-photo [data-testid="stCheckbox"] {margin-right:38px;}
+.block-container {max-width:1040px; padding:clamp(3.5rem,10vh,7rem) 3rem 4rem;}
+[data-testid="stPageLink"] a {color:#efbad6; font-weight:600; margin-bottom:8px;}
+h1 {margin:4px 0 0 !important; font-size:clamp(1.7rem,3vw,2.25rem) !important; letter-spacing:-.035em; padding:0 !important; line-height:1.15 !important;}
+.empty, .st-key-preview img {background:#202229; border:1px solid #414259; border-radius:12px;}
+.empty {aspect-ratio:1.65; display:grid; place-items:center;}
+.st-key-preview img {object-fit:contain; max-height:58vh;}
+.muted, .zero {color:#afb1c0;}
+.counts {display:grid; grid-template-columns:repeat(4,1fr); gap:12px; padding-top:5px;}
+.counts b {margin-left:4px;}
+.counts a {display:block; font-size:14px; color:#bdbeca;}
+.st-key-gallery img {height:170px; object-fit:contain; background:#121418; border-radius:6px;}
+.filename {font-weight:600; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;}
+.st-key-gallery [data-testid="stVerticalBlockBorderWrapper"] {background:#202229;}
+[data-testid="stFileUploaderDropzone"] {background:#20272b; border:1px dashed #54746e; border-radius:12px;
+    padding:24px 14px; flex-direction:column; justify-content:center; align-items:center; gap:10px;}
+[data-testid="stFileUploaderDropzone"] button[kind="secondary"] {background:#65ddcd; border:0;
+    color:#122726; border-radius:8px; padding:12px 23px;}
+[data-testid="stFileUploaderDropzone"] button[kind="secondary"]:hover {background:#87eada;}
 [data-testid="stFileUploaderDropzone"] button p {font-size:0;}
-[data-testid="stFileUploaderDropzone"] button p::after {content:"Выбрать файл"; font-size:.95rem;}
+[data-testid="stFileUploaderDropzone"] button p::after {content:"Загрузить фото"; font-size:17px; font-weight:650;}
 [data-testid="stFileUploaderDropzoneInstructions"] > div {display:none;}
-[data-testid="stFileUploaderDropzoneInstructions"]::after {content:"JPEG, PNG · до 20 МБ"; font-size:.85rem;}
+[data-testid="stFileUploaderDropzoneInstructions"]::after {content:"JPEG или PNG до 20 МБ"; font-size:14px; color:#b3c7c6;}
+[data-testid="stDownloadButton"] button:not(:disabled) {border-color:#80c896; color:#a9e8ba; background:#202b27;}
+.st-key-actions [data-testid="stDownloadButton"] button {min-height:56px;}
+@media(max-width:810px) {
+    .block-container {padding:3.25rem 1.25rem;}
+    .counts {grid-template-columns:repeat(2,1fr);}
+    .empty img {width:90px;}
+}
+[data-testid="stPageLink"] a p {color:#efbad6; font-size:17px;}
+[data-testid="stFileUploaderDropzone"]:has([kind="secondary"]) {display:grid; justify-items:center;}
+[data-testid="stFileUploaderDropzone"] button[aria-label="Add files"] {width:auto; padding:5px 12px; height:36px; color:#82e3d5;}
+[data-testid="stFileUploaderDropzone"] button[aria-label="Add files"]::after {content:"Другое фото"; white-space:nowrap; margin-left:5px;}
+@media (max-width:640px) {
+    [data-testid="stHorizontalBlock"]:has(> [data-testid="stColumn"] .st-key-actions) {flex-direction:column-reverse;}
+}

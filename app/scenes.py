@@ -1,7 +1,7 @@
 """Image input and the boundary between the UI and ml.detector."""
 import io
 import math
-from pathlib import Path
+from datetime import datetime, timezone
 from uuid import uuid4
 
 from PIL import Image, ImageDraw, ImageFont, ImageOps
@@ -13,7 +13,7 @@ FRUITS = {
     3: ("pear", "Груши", "#427447"),
     4: ("orange", "Апельсины", "#BD500D"),
 }
-SAMPLE = Path(__file__).with_name("sample.png")
+
 
 
 def read_image(raw):
@@ -29,23 +29,6 @@ def read_image(raw):
             return ImageOps.exif_transpose(im).convert("RGB")
     except (OSError, SyntaxError, Image.DecompressionBombError) as exc:
         raise ValueError("Не удалось прочитать фото. Проверьте файл JPEG или PNG.") from exc
-
-
-def demo_predict(image):
-    # Fixed layout of sample.png. No pixels are analysed.
-    layout = [
-        (1, .96, (123, 84, 351, 313)),
-        (3, .91, (486, 59, 695, 338)),
-        (4, .98, (819, 75, 1060, 308)),
-        (2, .89, (198, 388, 619, 599)),
-        (1, .94, (750, 383, 978, 612)),
-    ]
-    return [
-        dict(class_id=c, class_name=FRUITS[c][0], confidence=p,
-             xyxy=[x1*image.width/1200, y1*image.height/660,
-                   x2*image.width/1200, y2*image.height/660])
-        for c, p, (x1, y1, x2, y2) in layout
-    ]
 
 
 def validate(predictions, width, height):
@@ -74,15 +57,18 @@ def validate(predictions, width, height):
 
 def analyze(raw, filename, mode):
     image = read_image(raw)
-    if mode == "demo":
-        predictions = demo_predict(image)
+    if mode == "pretrained":
+        from app.pretrained import predict
+        detector = "YOLOv8m-OIV7"
     elif mode == "model":
         from ml.detector import predict
-        predictions = predict(image)
+        detector = "ml.detector"
     else:
         raise ValueError("Неизвестный режим.")
-    return dict(id=uuid4().hex, filename=filename, mode=mode, width=image.width,
-                height=image.height, image=raw, detections=validate(predictions, *image.size))
+    predictions = validate(predict(image), *image.size)
+    return dict(id=uuid4().hex, filename=filename, mode="model", detector=detector,
+                created_at=datetime.now(timezone.utc).isoformat(), width=image.width,
+                height=image.height, image=raw, detections=predictions)
 
 
 def counts(detections):
@@ -98,7 +84,7 @@ def preview(scene, show_boxes):
     if not show_boxes:
         return im
     draw = ImageDraw.Draw(im)
-    size = max(12, round(max(im.size) / 51))
+    size = max(12, round(max(im.size) / 39))
     font = ImageFont.load_default(size=size)
     for d in scene["detections"]:
         name, _, color = FRUITS[d["class_id"]]

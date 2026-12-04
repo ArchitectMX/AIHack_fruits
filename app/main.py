@@ -1,4 +1,5 @@
 """Run from the repository root with python -m streamlit run app/main.py."""
+import base64
 import os
 import sqlite3
 from datetime import datetime
@@ -8,137 +9,169 @@ from pathlib import Path
 import streamlit as st
 
 from app import store
-from app.scenes import FRUITS, SAMPLE, analyze, counts, preview
+from app.scenes import FRUITS, analyze, counts, preview, read_image
 
-MODE = os.getenv("FRUITS_MODE", "demo")
+ROOT = Path(__file__).resolve().parents[1]
+MODE = os.getenv("FRUITS_MODE", "model" if (ROOT / "ml/detector.py").exists() else "pretrained")
 DB = Path(os.getenv("FRUITS_DB", store.DEFAULT_DB))
+KCAL = {"apple": (52, 171688), "banana": (89, 173944), "pear": (57, 169118), "orange": (47, 169097)}
 state = st.session_state
 
 
-def date_label(record):
-    return datetime.fromisoformat(record["created_at"]).astimezone().strftime("%d.%m.%Y · %H:%M:%S")
+def date_label(scene):
+    return datetime.fromisoformat(scene["created_at"]).astimezone().strftime("%d.%m.%Y · %H:%M")
 
 
-def show_photo(scene):
-    with st.container(border=True, key="photo"):
-        with st.container(horizontal=True, horizontal_alignment="distribute", vertical_alignment="center"):
-            st.markdown("**Снимок**")
-            frames = st.toggle("Рамки", True, key="frames")
-        st.image(preview(scene, frames), width="stretch", output_format="PNG")
-        size = f'{scene["width"]} × {scene["height"]}'
-        st.html(f'<div class="file"><span>{escape(scene["filename"])}</span><span>{size}</span></div>')
-        if scene["detections"]:
-            with st.expander("Уверенность и координаты"):
-                st.caption("Координаты в пикселях от левого верхнего угла снимка.")
-                st.dataframe([
-                    {"Класс": d["class_name"], "Уверенность": f"{d['confidence']:.1%}",
-                     **dict(zip(("x₁", "y₁", "x₂", "y₂"), d["xyxy"]))}
-                    for d in scene["detections"]
-                ], hide_index=True)
+def heading(text):
+    st.html(f"<h1>{escape(text)}</h1>")
 
 
-def tally(scene):
+def download(data, label="Скачать CSV"):
+    st.download_button(label, data or b"", file_name="fruits.csv", mime="text/csv",
+                       disabled=not data, icon=":material/download:", width="stretch",
+                       on_click="ignore")
+
+
+def result(scene):
+    with st.container(key="preview"):
+        st.image(preview(scene, True), width="stretch", output_format="PNG")
+    total = len(scene["detections"])
+    heading(f"Фруктов на фото — {total}" if total else "Фрукты не обнаружены")
     amounts = counts(scene["detections"])
-    rows = "".join(
-        f'<div class="fruit"><i style="background:{color}"></i>{title}'
-        f'<small>{name}</small><b>{amounts[name]}</b></div>'
-        for name, title, color in FRUITS.values())
-    title = "Демо-подсчёт" if scene["mode"] == "demo" else "Всего плодов"
-    st.html(f'<div class="total">{title}<strong>{sum(amounts.values())} <small>шт.</small></strong></div>{rows}')
-    if not scene["detections"]:
-        st.caption("Целевые фрукты не обнаружены.")
+    items = []
+    for name, title, _ in FRUITS.values():
+        n = amounts[name]
+        kcal, fdc = KCAL[name]
+        link = (f'<a href="https://fdc.nal.usda.gov/food-details/{fdc}/nutrients" '
+                f'target="_blank">{kcal} ккал</a>') if n else ""
+        items.append(f'<div class="{"found" if n else "zero"}">{title} <b>{n}</b>{link}</div>')
+    st.html('<div class="counts">' + "".join(items) + "</div>")
+    if total:
+        st.caption("Калорийность на 100 г по данным USDA.")
 
 
-def upload_changed():
-    state.pop("scene", None)
+def clear_upload():
+    state.pop("result", None)
     state.pop("problem", None)
 
 
 def intake():
-    left, right = st.columns([1.85, 1], gap="medium")
-    with right:
-        with st.container(border=True, key="intake"):
-            st.markdown("**Загрузить снимок**")
-            upload = st.file_uploader("Загрузить снимок", ["jpg", "jpeg", "png"],
-                                      label_visibility="collapsed", key="upload", on_change=upload_changed)
-            if "scene" not in state and "problem" not in state and (upload or MODE == "demo"):
-                try:
-                    raw = upload.getvalue() if upload else SAMPLE.read_bytes()
-                    filename = upload.name if upload else "Пример · фруктовая партия.png"
-                    with st.spinner("Обрабатываем снимок…"):
-                        state.scene = analyze(raw, filename, MODE)
-                except ImportError:
-                    state.problem = "Не удалось подключить ml.detector. Проверьте модуль и зависимости модели."
-                except Exception as exc:
-                    # Detector errors must never be treated as empty predictions or demo results.
-                    state.problem = f"Не удалось обработать снимок. {exc}"
-            if "problem" in state:
-                st.error(state.problem)
-                st.button("Повторить", on_click=upload_changed)
-                return
-            if "scene" not in state:
-                left.info("Загрузите JPEG или PNG, чтобы увидеть результаты подсчёта.")
-                return
-            scene = state.scene
-            tally(scene)
+    st.page_link(history_page, label="История", icon=":material/history:")
+    photo, actions = st.columns([1.75, 1], gap="large")
+    with actions, st.container(key="actions"):
+        upload = st.file_uploader("Загрузить фото", ["jpg", "jpeg", "png"],
+                                  label_visibility="collapsed", key="upload", on_change=clear_upload)
+        if upload and "result" not in state and "problem" not in state:
+            try:
+                with st.spinner("Распознаём фрукты…"):
+                    state.result = analyze(upload.getvalue(), upload.name, MODE)
+            except ImportError as exc:
+                state.problem = f"Не удалось подключить детектор. Проверьте установку по README. {exc}"
+            except Exception as exc:
+                # A failed prediction must not become a record with zero objects.
+                state.problem = f"Не удалось обработать фото. {exc}"
+        scene = state.get("result")
+        download(store.as_csv([scene]) if scene else None)
+        if scene:
             saved = state.get("saved_id") == scene["id"]
-            if st.button("Сохранено в журнале" if saved else "Сохранить в журнал",
-                         type="primary", disabled=saved, width="stretch",
-                         icon=":material/check:" if saved else ":material/bookmark_add:"):
+            if st.button("Сохранено" if saved else "Сохранить в историю", disabled=saved,
+                         icon=":material/check:" if saved else ":material/bookmark_add:", width="stretch"):
                 store.save(DB, scene)
                 state.saved_id = scene["id"]
                 st.rerun()
-    with left:
-        show_photo(scene)
+            st.caption(f'Модель · {scene["detector"]}')
+        if "problem" in state:
+            st.error(state.problem)
+            if upload:
+                st.button("Повторить", on_click=clear_upload)
+    with photo:
+        if scene:
+            result(scene)
+        elif upload:
+            try:
+                image = read_image(upload.getvalue())
+                image.thumbnail((1100, 800))
+                st.image(image, width="stretch")
+            except ValueError:
+                pass  # The upload error is already shown beside the file.
+        else:
+            icon = base64.b64encode((ROOT / "app/fruit.svg").read_bytes()).decode()
+            st.html(f'<div class="empty"><img src="data:image/svg+xml;base64,{icon}" alt=""></div>')
+            heading("Фрукты на фото")
+            st.html('<div class="muted">Яблоки, бананы, груши и апельсины</div>')
 
 
-def journal():
-    records = store.history(DB, MODE)
+@st.dialog("Результат", width="large")
+def detail(key):
+    scene = store.load(DB, key)
+    st.text(f'{scene["filename"]}  ·  {date_label(scene)}  ·  {scene["detector"]}')
+    result(scene)
+    st.download_button("Скачать оригинал", scene["image"], file_name=scene["filename"],
+                       icon=":material/image:", on_click="ignore")
+
+
+def choose(key):
+    if state["pick_" + key]:
+        state.chosen.add(key)
+    else:
+        state.chosen.discard(key)
+
+
+def gallery():
+    st.page_link(home_page, label="К загрузке", icon=":material/arrow_back:")
+    heading("История")
+    records = store.history(DB)
     if not records:
-        st.info("В журнале пока пусто. Сохраните снимок на вкладке «Приёмка».")
+        st.caption("Пока нет фотографий. После загрузки нажмите «Сохранить в историю».")
         return
-    labels = {r["id"]: f'{date_label(r)}  ·  {r["filename"]}  ·  {r["id"][:6]}' for r in records}
-    rows = list(labels)
-    selected = st.selectbox(f"Открыть запись (всего {len(rows)})", rows, format_func=labels.get)
-    scene = store.load(DB, selected)
-    left, right = st.columns([1.85, 1], gap="medium")
-    with left:
-        show_photo(scene)
-    with right, st.container(border=True, key="journal"):
-        tally(scene)
-        st.markdown("**Экспорт результатов**")
-        scope = st.selectbox("Выгрузить", ["Открытую запись", "Несколько записей", "Весь журнал"],
-                             label_visibility="collapsed")
-        if scope == "Несколько записей":
-            ids = st.multiselect("Записи", rows, format_func=labels.get, placeholder="Выберите снимки")
-        else:
-            ids = rows if scope == "Весь журнал" else [selected]
-        st.download_button(f"Скачать JSON ({len(ids)})", store.export(DB, ids),
-                           file_name=f"fruits-{MODE}.json", mime="application/json",
-                           icon=":material/download:", disabled=not ids, type="primary", width="stretch")
-        st.caption("В файле будут названия снимков, даты, рамки и количество. Фото останутся в базе.")
+    if "chosen" not in state:
+        state.chosen = set()
+    ids = [r["id"] for r in records]
+    state.chosen.intersection_update(ids)
+    page_size = 9
+    pages = (len(ids) + page_size - 1) // page_size
+    page = st.selectbox("Страница", range(1, pages + 1), width=140) if pages > 1 else 1
+    visible = ids[(page-1)*page_size:page*page_size]
+    with st.container(horizontal=True, vertical_alignment="center"):
+        all_selected = len(ids) == len(state.chosen)
+        if st.button("Снять выбор" if all_selected else "Выбрать все"):
+            state.chosen = set() if all_selected else set(ids)
+            for key in visible:
+                state["pick_" + key] = key in state.chosen
+            st.rerun()
+        chosen = [key for key in ids if key in state.chosen]
+        with st.container(width=230):
+            download(store.export(DB, chosen) if chosen else None,
+                     f"Скачать CSV ({len(chosen)})" if chosen else "Скачать CSV")
+    with st.container(key="gallery"):
+        for i, key in enumerate(visible):
+            if i % 3 == 0:
+                columns = st.columns(3)
+            with columns[i % 3], st.container(border=True):
+                scene = store.load(DB, key)
+                thumb = preview(scene, True)
+                thumb.thumbnail((540, 350))
+                st.image(thumb, width="stretch")
+                st.html(f'<div class="filename">{escape(scene["filename"])}</div>')
+                st.caption(date_label(scene))
+                summary = " · ".join(f"{title} {scene['counts'][name]}" for name, title, _ in
+                                     FRUITS.values() if scene["counts"][name])
+                st.write(summary or "Фрукты не обнаружены")
+                with st.container(horizontal=True, horizontal_alignment="distribute", vertical_alignment="center"):
+                    widget = "pick_" + key
+                    if widget not in state:
+                        state[widget] = key in state.chosen
+                    st.checkbox("В CSV", key=widget, on_change=choose, args=(key,))
+                    if st.button("Открыть", key="open_" + key):
+                        detail(key)
 
 
-def main():
-    st.set_page_config(page_title="Долька · Журнал приёмки", page_icon="🍊", layout="wide")
-    st.html(Path(__file__).with_name("style.css"))
-    if MODE not in {"demo", "model"}:
-        st.error("Укажите FRUITS_MODE=demo или FRUITS_MODE=model.")
-        return
-    with st.container(key="top", horizontal=True, horizontal_alignment="distribute", vertical_alignment="center"):
-        st.html('<div class="brand"><i></i>Долька</div>', width="content")
-        page = st.segmented_control("Раздел", ["Приёмка", "Журнал"], default="Приёмка",
-                                    required=True, label_visibility="collapsed")
-    st.title("Новая приёмка" if page == "Приёмка" else "Журнал приёмки", anchor=False)
-    if MODE == "demo":
-        st.html('<div class="demo"><b>Демо</b>Модель не подключена. На любом снимке показаны одни и те же пять условных рамок. Демо-записи хранятся отдельно.</div>')
-    try:
-        if page == "Приёмка":
-            intake()
-        else:
-            journal()
-    except (sqlite3.Error, OSError, ValueError) as exc:
-        st.error(f"Не удалось завершить операцию. Проверьте файл базы и права доступа. {exc}")
-
-
-main()
+st.set_page_config(page_icon="🍐", layout="wide")
+st.html(ROOT / "app/style.css")
+home_page = st.Page(intake, title="Фрукты на фото", default=True)
+history_page = st.Page(gallery, title="История", url_path="history")
+page = st.navigation([home_page, history_page], position="hidden")
+try:
+    page.run()
+except (sqlite3.Error, OSError, ValueError) as exc:
+    st.error(f"Не удалось завершить операцию. {exc}")

@@ -1,14 +1,15 @@
 """One SQLite transaction per saved scene. Listing and export never read BLOBs."""
+import csv
+import io
 import json
 import sqlite3
 from contextlib import closing, contextmanager
-from datetime import datetime, timezone
 from pathlib import Path
 
 from app.scenes import FRUITS, counts
 
 DEFAULT_DB = Path(__file__).resolve().parents[1] / "data" / "journal.sqlite3"
-FIELDS = "id, created_at, filename, mode, width, height"
+FIELDS = "id, created_at, filename, mode, width, height, detector"
 
 
 @contextmanager
@@ -21,7 +22,8 @@ def connect(path):
             CREATE TABLE IF NOT EXISTS scenes (
                 id TEXT PRIMARY KEY NOT NULL, created_at TEXT NOT NULL,
                 filename TEXT NOT NULL, mode TEXT NOT NULL CHECK(mode IN ('demo','model')),
-                width INTEGER NOT NULL, height INTEGER NOT NULL, image BLOB NOT NULL
+                width INTEGER NOT NULL, height INTEGER NOT NULL, image BLOB NOT NULL,
+                detector TEXT NOT NULL
             );
             CREATE TABLE IF NOT EXISTS detections (
                 scene_id TEXT NOT NULL REFERENCES scenes(id), idx INTEGER NOT NULL,
@@ -32,16 +34,18 @@ def connect(path):
             );
         """)
         with db:
+            if "detector" not in {r["name"] for r in db.execute("PRAGMA table_info(scenes)")}:
+                db.execute("ALTER TABLE scenes ADD COLUMN detector TEXT NOT NULL DEFAULT 'unknown'")
             yield db
 
 
 def save(path, scene):
     with connect(path) as db:
         inserted = db.execute("""
-            INSERT INTO scenes(id, created_at, filename, mode, width, height, image)
-            VALUES (:id, :created_at, :filename, :mode, :width, :height, :image)
+            INSERT INTO scenes(id, created_at, filename, mode, width, height, image, detector)
+            VALUES (:id, :created_at, :filename, :mode, :width, :height, :image, :detector)
             ON CONFLICT(id) DO NOTHING
-        """, {**scene, "created_at": datetime.now(timezone.utc).isoformat()})
+        """, scene)
         if inserted.rowcount:
             db.executemany("INSERT INTO detections VALUES (?,?,?,?,?,?,?,?)", (
                 (scene["id"], i, d["class_id"], d["confidence"], *d["xyxy"])
@@ -49,15 +53,15 @@ def save(path, scene):
             ))
 
 
-def history(path, mode):
+def history(path):
     with connect(path) as db:
         return [dict(row) for row in db.execute(
-            f"SELECT {FIELDS} FROM scenes WHERE mode = ? ORDER BY created_at DESC", (mode,))]
+            f"SELECT {FIELDS} FROM scenes WHERE mode = 'model' ORDER BY created_at DESC")]
 
 
 def _load(db, scene_id, include_image):
     fields = FIELDS + (", image" if include_image else "")
-    row = db.execute(f"SELECT {fields} FROM scenes WHERE id = ?", (scene_id,)).fetchone()
+    row = db.execute(f"SELECT {fields} FROM scenes WHERE mode = 'model' AND id = ?", (scene_id,)).fetchone()
     if row is None:
         raise ValueError("Запись отсутствует. Обновите журнал.")
     detections = []
@@ -74,7 +78,23 @@ def load(path, scene_id):
         return _load(db, scene_id, True)
 
 
+def as_csv(records):
+    out = io.StringIO(newline="")
+    writer = csv.writer(out, delimiter=";")
+    writer.writerow(["id", "created_at", "filename", "width", "height", "detector",
+                     "total", "apple", "banana", "pear", "orange", "detections"])
+    for record in records:
+        objects = record["detections"]
+        name = record["filename"]
+        # Do not let spreadsheets evaluate untrusted filenames as formulas.
+        if name.lstrip().startswith(("=", "+", "-", "@")) or name.startswith(("\t", "\r", "\n")):
+            name = "'" + name
+        writer.writerow([record["id"], record["created_at"], name, record["width"],
+                         record["height"], record["detector"], len(objects),
+                         *counts(objects).values(), json.dumps(objects, allow_nan=False)])
+    return out.getvalue().encode("utf-8-sig")
+
+
 def export(path, ids):
     with connect(path) as db:
-        records = [_load(db, key, False) for key in ids]
-    return json.dumps(records, ensure_ascii=False, indent=2, allow_nan=False)
+        return as_csv(_load(db, key, False) for key in ids)
