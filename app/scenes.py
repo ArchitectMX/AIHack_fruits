@@ -59,7 +59,7 @@ def analyze(raw, filename, mode):
     image = read_image(raw)
     if mode == "pretrained":
         from app.pretrained import predict
-        detector = "YOLOv8m-OIV7"
+        detector = "YOLO11n-COCO"
     elif mode == "model":
         from ml.detector import predict
         detector = "ml.detector"

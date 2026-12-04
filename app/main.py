@@ -52,6 +52,8 @@ def narration(scene):
 
 
 def result(scene):
+    if scene["detector"] == "YOLO11n-COCO":
+        st.caption("YOLO11n обучена на COCO. Класс груши появится после дообучения на данных команды.")
     with st.container(key="preview"):
         st.image(preview(scene, True), width="stretch", output_format="PNG")
     total = len(scene["detections"])

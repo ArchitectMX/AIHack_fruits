@@ -16,7 +16,7 @@ ENV = ROOT / ".venv"
 PYTHON = ENV / ("Scripts/python.exe" if os.name == "nt" else "bin/python")
 STAMP = ENV / ".fruits-requirements"
 URLS = {
-    "yolov8m-oiv7.pt": "https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8m-oiv7.pt",
+    "yolo11n.pt": "https://github.com/ultralytics/assets/releases/download/v8.3.0/yolo11n.pt",
     "v5_6_ru.pt": "https://models.silero.ai/models/tts/ru/v5_6_ru.pt",
 }
 

@@ -63,7 +63,7 @@ class JournalTest(unittest.TestCase):
         data = store.export(self.db, [first["id"], other["id"]])
         exported, empty = csv.DictReader(io.StringIO(data.decode("utf-8-sig")), delimiter=";")
         self.assertEqual(exported["filename"], first["filename"])
-        self.assertEqual(exported["detector"], "YOLOv8m-OIV7")
+        self.assertEqual(exported["detector"], "YOLO11n-COCO")
         self.assertNotIn("image", exported)
         self.assertEqual(json.loads(exported["detections"]), first["detections"])
         self.assertEqual(exported["pear"], "1")
