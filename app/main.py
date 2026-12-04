@@ -8,7 +8,7 @@ from pathlib import Path
 
 import streamlit as st
 
-from app import store
+from app import store, voice
 from app.scenes import FRUITS, analyze, counts, preview, read_image
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -30,6 +30,25 @@ def download(data, label="Скачать CSV"):
     st.download_button(label, data or b"", file_name="fruits.csv", mime="text/csv",
                        disabled=not data, icon=":material/download:", width="stretch",
                        on_click="ignore")
+
+
+def narration(scene):
+    text = voice.describe(scene)
+    try:
+        audio = voice.speak(text)
+    except Exception as exc:
+        # Audio is optional: preserve detection, saving and CSV if synthesis fails.
+        with st.expander("Описание снимка"):
+            st.write(text)
+            st.caption("Озвучка недоступна. Проверьте установку Silero по README.")
+            if not isinstance(exc, FileNotFoundError):
+                st.caption(str(exc))
+        return
+    player = st.components.v2.component(
+        "fruit_voice", html=(ROOT / "app/player.html").read_text(),
+        js=(ROOT / "app/player.js").read_text())
+    player(data={"text": text, "audio": base64.b64encode(audio).decode(),
+                 "peaks": voice.peaks(audio)}, key="voice_" + scene["id"])
 
 
 def result(scene):
@@ -79,6 +98,7 @@ def intake():
                 store.save(DB, scene)
                 state.saved_id = scene["id"]
                 st.rerun()
+            player_slot = st.container()
             st.caption(f'Модель · {scene["detector"]}')
         if "problem" in state:
             st.error(state.problem)
@@ -101,11 +121,19 @@ def intake():
             st.html('<div class="muted">Яблоки, бананы, груши и апельсины</div>')
 
 
+    if scene:
+        with player_slot:
+            narration(scene)
+
+
 @st.dialog("Результат", width="large")
 def detail(key):
     scene = store.load(DB, key)
     st.text(f'{scene["filename"]}  ·  {date_label(scene)}  ·  {scene["detector"]}')
+    player_slot = st.container()
     result(scene)
+    with player_slot:
+        narration(scene)
     st.download_button("Скачать оригинал", scene["image"], file_name=scene["filename"],
                        icon=":material/image:", on_click="ignore")
 
