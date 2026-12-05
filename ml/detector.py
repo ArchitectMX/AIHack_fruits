@@ -9,6 +9,10 @@ ROOT = Path(__file__).resolve().parents[1]
 CONFIG_PATH = Path(os.getenv("FRUITS_MODEL_CONFIG", ROOT / "ml/config.json"))
 
 
+def model_name():
+    return json.loads(CONFIG_PATH.read_text(encoding="utf-8")).get("model_name", "Модель команды")
+
+
 @lru_cache(maxsize=1)
 def load_model():
     if not CONFIG_PATH.is_file():
@@ -48,6 +52,8 @@ def predict(image):
         image,
         imgsz=int(config.get("imgsz", 640)),
         conf=float(config.get("confidence_threshold", 0.25)),
+        iou=float(config.get("nms_iou", 0.7)),
+        max_det=int(config.get("max_det", 300)),
         device=device,
         verbose=False,
     )

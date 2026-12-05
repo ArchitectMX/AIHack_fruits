@@ -1,0 +1,10 @@
+{
+  "source_run": "runs/fruit/yolo11n_whole_20261205_162535",
+  "sha256": "c009b418b91faf1bab8fa620adec8361e026b483bd156d5e42ea27dc99b3f661",
+  "data": "dataset/whole_final_v6/data.yaml",
+  "completed_epochs": 21,
+  "checkpoint": "best.pt",
+  "imgsz": 640,
+  "confidence_threshold": 0.25,
+  "notes": "Threshold retained, not newly optimized; validation metrics are DFV16 domain only"
+}

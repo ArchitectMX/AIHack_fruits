@@ -1,0 +1,8 @@
+names:
+- apple
+- banana
+- pear
+- orange
+path: .
+train: images/train
+val: images/val

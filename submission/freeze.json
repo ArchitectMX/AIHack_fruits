@@ -1,0 +1,27 @@
+{
+  "created_at": "2026-12-05T14:28:52.461907+00:00",
+  "model_config": {
+    "model_name": "YOLO11n · целые фрукты v6",
+    "weights": "models/fruit-yolo11n-whole-v6.pt",
+    "sha256": "c009b418b91faf1bab8fa620adec8361e026b483bd156d5e42ea27dc99b3f661",
+    "imgsz": 640,
+    "confidence_threshold": 0.25,
+    "device": "cpu",
+    "nms_iou": 0.7,
+    "max_det": 300
+  },
+  "pipeline_sha256": {
+    "ml/detector.py": "af8d0538b8f7f659cc82bcbd1ec989143db28fcdc8a73214eaa3b076df11f519",
+    "app/scenes.py": "a114bc282d83ed10de24594f7f7aa135a40a1c41b0b15b547b621cabdcc9f819",
+    "scripts/batch_predict.py": "c68aa8ab270c318de60af73ad4acba40825559811f69ac19a7234894c8100932"
+  },
+  "threshold_selection": "Retained 0.25, not optimized on own val because own held-out data unavailable",
+  "organizer_data_used": false,
+  "versions": {
+    "python": "3.12.13",
+    "torch": "2.15.0",
+    "ultralytics": "8.4.226",
+    "pillow": "12.3.0",
+    "streamlit": "1.68.0"
+  }
+}

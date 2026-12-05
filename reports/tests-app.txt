@@ -1,0 +1,17 @@
+test_bananas_and_invalid_boxes (test_journal.JournalTest.test_bananas_and_invalid_boxes) ... ok
+test_jpeg_exif (test_journal.JournalTest.test_jpeg_exif) ... ok
+test_legacy_demo_stays_hidden (test_journal.JournalTest.test_legacy_demo_stays_hidden) ... ok
+test_model_empty_result_and_failure (test_journal.JournalTest.test_model_empty_result_and_failure) ... 2026-12-05 17:27:33.568 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+<torch_package_0>.tts_package/multi_acc_v3_package.py:335: SyntaxWarning: invalid escape sequence '\^'
+  text = re.sub(r'[^{}]'.format(self.symbols[3:] + '\^'), '', text)
+ok
+test_persistence_and_selected_export (test_journal.JournalTest.test_persistence_and_selected_export) ... ok
+test_transaction_rollback (test_journal.JournalTest.test_transaction_rollback) ... ok
+test_crowded_scene_is_summarized (test_voice.VoiceTest.test_crowded_scene_is_summarized) ... ok
+test_locations_follow_the_detections (test_voice.VoiceTest.test_locations_follow_the_detections) ... ok
+test_russian_quantities (test_voice.VoiceTest.test_russian_quantities) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 3.253s
+
+OK

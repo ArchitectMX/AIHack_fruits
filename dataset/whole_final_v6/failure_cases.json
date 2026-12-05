@@ -1,0 +1,7 @@
+[
+ {"case":"three overlapping oranges","expected_visible_whole_fruits":3,"observed_original_model":2,"purpose":"same-class occlusion regression; screenshot only, not admitted as training photo"},
+ {"case":"promotional apple layout","purpose":"diagnostic domain shift, outside primary real-scene evaluation; do not label printed/packaging fruit as targets"},
+ {"case":"dense banana pile","purpose":"individual visible instances, no group boxes; compare old and new checkpoints at fixed settings"},
+ {"case":"three pears with foliage","expected_visible_whole_fruits":3,"purpose":"occlusion and natural colour variation"},
+ {"case":"brown whole bananas","purpose":"natural ripeness variation; remains underrepresented, quality not yet demonstrated"}
+]

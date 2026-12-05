@@ -1,8 +1,10 @@
 {
-  "model_name": "YOLO11n · дообучена на сбалансированном наборе",
-  "weights": "models/fruit-yolo11n-balanced.pt",
-  "sha256": "fad5adf9c00cfee61f2eb4b1cb2a18b6937b445a635f032e0c0d1cb81764ab90",
+  "model_name": "YOLO11n · целые фрукты v6",
+  "weights": "models/fruit-yolo11n-whole-v6.pt",
+  "sha256": "c009b418b91faf1bab8fa620adec8361e026b483bd156d5e42ea27dc99b3f661",
   "imgsz": 640,
   "confidence_threshold": 0.25,
-  "device": "cpu"
+  "device": "cpu",
+  "nms_iou": 0.7,
+  "max_det": 300
 }

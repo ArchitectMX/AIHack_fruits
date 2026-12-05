@@ -1,5 +1,7 @@
-train: data/own/images/train
-val: data/own/images/val
+path: dataset/final
+train: images/train
+val: images/val
+test: images/test
 names:
   0: apple
   1: banana

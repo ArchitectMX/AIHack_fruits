@@ -15,7 +15,7 @@
 
 ## Сегодня ночью · MacBook с M1 Pro
 
-Команды выполняются из корня репозитория после проверки квот из [AGENTS.md](../AGENTS.md). [`fruits.yaml`](../fruits.yaml) ожидает изображения в `data/own/images/{train,val}` и соответствующие метки в `data/own/labels/{train,val}` с ID `0 apple`, `1 banana`, `2 pear`, `3 orange`. Разбивать по сериям. Для кадров без целевых объектов Ultralytics допускает отсутствие файла метки. При первом запуске нужные предобученные веса загружаются из Ultralytics, либо их можно заранее положить в `weights/`. [Формат данных](https://docs.ultralytics.com/datasets/detect) · [Обучение Detect](https://docs.ultralytics.com/tasks/detect)
+Команды выполняются из корня репозитория. [`fruits.yaml`](../fruits.yaml) указывает на локальный `dataset/final/images/{train,val,test}` и `dataset/final/labels/{train,val,test}` с ID `0 apple`, `1 banana`, `2 pear`, `3 orange`. В основе DFV16 с официальным leakage-free split; 106 своих кадров из одной серии находятся в train. Добавляйте свои val/test только целыми съёмочными сериями. Для пустого целевого кадра оставляйте пустой TXT-файл. [Формат данных](https://docs.ultralytics.com/datasets/detect) · [Обучение Detect](https://docs.ultralytics.com/tasks/detect)
 
 На проверенном Mac Apple M1 Pro с 32 ГБ в `.venv` стоят Python 3.12.13, Ultralytics 8.4.226 и PyTorch 2.15.0. В среде Codex PyTorch собран с MPS, но `is_available()` вернул `False`. Повторить проверку в обычном терминале и сверить устройство в первой строке лога Ultralytics, поскольку эта версия при недоступном MPS выбирает CPU. [PyTorch MPS](https://docs.pytorch.org/docs/main/notes/mps.html) · [Обучение Ultralytics на MPS](https://docs.ultralytics.com/modes/train#apple-silicon-mps-training)
 

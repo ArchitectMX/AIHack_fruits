@@ -1,0 +1,74 @@
+{
+  "classes": {
+    "apple": 0,
+    "banana": 1,
+    "pear": 2,
+    "orange": 3
+  },
+  "images_per_split": {
+    "train": 2218,
+    "val": 453,
+    "test": 452
+  },
+  "boxes_per_split": {
+    "train": {
+      "banana": 697,
+      "orange": 593,
+      "apple": 1338,
+      "pear": 1013
+    },
+    "val": {
+      "apple": 280,
+      "orange": 122,
+      "pear": 211,
+      "banana": 123
+    },
+    "test": {
+      "apple": 277,
+      "orange": 121,
+      "pear": 211,
+      "banana": 122
+    }
+  },
+  "team_boxes_per_split": {
+    "train": {
+      "banana": 126,
+      "orange": 28,
+      "apple": 37,
+      "pear": 22
+    },
+    "val": {},
+    "test": {}
+  },
+  "external_dfv16_boxes_per_split": {
+    "train": {
+      "orange": 565,
+      "pear": 991,
+      "apple": 1301,
+      "banana": 571
+    },
+    "val": {
+      "apple": 280,
+      "orange": 122,
+      "pear": 211,
+      "banana": 123
+    },
+    "test": {
+      "apple": 277,
+      "orange": 121,
+      "pear": 211,
+      "banana": 122
+    }
+  },
+  "team_images_per_split": {
+    "train": 106,
+    "val": 0,
+    "test": 0
+  },
+  "empty_target_images_per_split": {
+    "train": 832,
+    "val": 180,
+    "test": 180
+  },
+  "exact_duplicate_hashes": 0
+}

@@ -1,0 +1,36 @@
+{
+  "train_images": 1068,
+  "images_per_class": {
+    "apple": 299,
+    "banana": 299,
+    "pear": 299,
+    "orange": 299
+  },
+  "boxes_per_class": {
+    "apple": 719,
+    "banana": 694,
+    "pear": 646,
+    "orange": 645
+  },
+  "val_images": 453,
+  "reviewed_candidates": 1375,
+  "approved_candidates": 1083,
+  "near_val_excluded": 3,
+  "manual_corrected_images": 2,
+  "negative_train_images": 117,
+  "start_checkpoint": {
+    "model_name": "YOLO11n · DFV16 (до исправления данных)",
+    "weights": "models/fruit-yolo11n-dfv16.pt",
+    "sha256": "ee9c28f3becb62f9cf9791b223076b01c5209e64e0dfe2ab4ef8b749e6061c44",
+    "imgsz": 640,
+    "confidence_threshold": 0.25,
+    "device": "cpu"
+  },
+  "notes": [
+    "Train contact-sheet visual triage complete; not pixel-level annotation audit",
+    "Validation inherited from DFV16; no independent new-domain quality claim",
+    "No cut fruit admitted intentionally; no user probe images used",
+    "Class image balance is exact; instance counts differ",
+    "No training started by this preparation script"
+  ]
+}

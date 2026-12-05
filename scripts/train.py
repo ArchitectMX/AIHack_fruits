@@ -18,18 +18,24 @@ def main():
 
     if not torch.backends.mps.is_available():
         raise SystemExit('MPS unavailable. Run in the Mac terminal and check PyTorch before overnight training.')
+    config = yaml.safe_load((ROOT / 'fruits.yaml').read_text())
+    dataset_root = Path(config.get('path', '.'))
+    if not dataset_root.is_absolute():
+        dataset_root = (ROOT / dataset_root).resolve()
     for split in ('train', 'val'):
-        images = ROOT / 'data/own/images' / split
-        labels = ROOT / 'data/own/labels' / split
+        split_path = Path(config[split])
+        if not split_path.is_absolute():
+            split_path = dataset_root / split_path
+        images = split_path
+        labels = dataset_root / 'labels' / images.name
         files = [p for p in images.glob('*') if p.suffix.lower() in {'.jpg', '.jpeg', '.png'}]
         if not files:
             raise SystemExit(f'No images in {images}')
         missing = [p.name for p in files if not (labels / (p.stem + '.txt')).is_file()]
         if missing:
             raise SystemExit(f'Missing annotations in {split}, including empty TXT for negatives: {missing[:10]}')
-    config = yaml.safe_load((ROOT / 'fruits.yaml').read_text())
-    config['path'] = str(ROOT)
-    config_path = ROOT / 'data/training-absolute.yaml'
+    config['path'] = str(dataset_root)
+    config_path = dataset_root / 'training-absolute.yaml'
     config_path.write_text(yaml.safe_dump(config))
     YOLO(str(ROOT / f'weights/yolo11{args.model}.pt')).train(
         data=str(config_path), device='mps', imgsz=640, batch=args.batch,
