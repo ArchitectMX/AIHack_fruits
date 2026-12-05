@@ -1,7 +1,7 @@
 {
-  "model_name": "YOLO11n · целые фрукты v6",
-  "weights": "models/fruit-yolo11n-whole-v6.pt",
-  "sha256": "c009b418b91faf1bab8fa620adec8361e026b483bd156d5e42ea27dc99b3f661",
+  "model_name": "YOLO11n · целые фрукты v6 + дообучение",
+  "weights": "models/fruit-yolo11n-whole-v6-refine.pt",
+  "sha256": "38c85a9433c720754461feb115841749dd0e0b130e0a0791f91bffde9976244a",
   "imgsz": 640,
   "confidence_threshold": 0.25,
   "device": "cpu",

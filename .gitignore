@@ -19,6 +19,7 @@ __pycache__/
 !models/fruit-yolo11n-balanced.pt
 !models/fruit-yolo11n-dfv16.pt
 !models/fruit-yolo11n-whole-v6.pt
+!models/fruit-yolo11n-whole-v6-refine.pt
 /submission/local/
 /dataset/recovery_v5/
 /dataset/whole_final_v6/images/
