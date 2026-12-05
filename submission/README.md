@@ -1,6 +1,6 @@
 # Передача проекта
 
-Техническая версия: `submission-2026-12-05-v3` в https://github.com/ArchitectMX/AIHack_fruits . Используйте ссылку на tag: https://github.com/ArchitectMX/AIHack_fruits/tree/submission-2026-12-05-v3 . Готовая версия находится в main; app — рабочая ветка следующих изменений сайта.
+Техническая версия: `submission-2026-12-05-v4` в https://github.com/ArchitectMX/AIHack_fruits . Используйте ссылку на tag: https://github.com/ArchitectMX/AIHack_fruits/tree/submission-2026-12-05-v4 . Готовая версия находится в main; app — рабочая ветка следующих изменений сайта.
 
 ## Что уже подготовлено
 
