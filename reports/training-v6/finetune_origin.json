@@ -1,0 +1,6 @@
+{
+  "weights": "models/fruit-yolo11n-dfv16.pt",
+  "sha256": "ee9c28f3becb62f9cf9791b223076b01c5209e64e0dfe2ab4ef8b749e6061c44",
+  "data": "dataset/whole_final_v6/data.yaml",
+  "notes": "confidence threshold not selected yet; see data config for validation split; no organizer data"
+}

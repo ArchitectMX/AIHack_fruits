@@ -1,0 +1,74 @@
+{
+  "dataset": "hard_external_val",
+  "images": 326,
+  "model_config": {
+    "model_name": "YOLO11n · целые фрукты v6",
+    "weights": "models/fruit-yolo11n-whole-v6.pt",
+    "sha256": "c009b418b91faf1bab8fa620adec8361e026b483bd156d5e42ea27dc99b3f661",
+    "imgsz": 640,
+    "confidence_threshold": 0.25,
+    "device": "cpu",
+    "nms_iou": 0.7,
+    "max_det": 300
+  },
+  "match_iou": 0.5,
+  "nms_iou": 0.7,
+  "max_det": 300,
+  "map_confidence_floor": 0.001,
+  "mAP50": 0.32752677786389095,
+  "mAP50_95": 0.20516022479175647,
+  "classes": {
+    "apple": {
+      "tp": 157,
+      "fp": 559,
+      "fn": 172,
+      "precision": 0.21927374301675978,
+      "recall": 0.47720364741641336,
+      "f1": 0.3004784688995215,
+      "count_mae": 2.0950920245398774,
+      "predicted": 716,
+      "labels": 329
+    },
+    "banana": {
+      "tp": 58,
+      "fp": 142,
+      "fn": 57,
+      "precision": 0.29,
+      "recall": 0.5043478260869565,
+      "f1": 0.3682539682539683,
+      "count_mae": 0.5306748466257669,
+      "predicted": 200,
+      "labels": 115
+    },
+    "pear": {
+      "tp": 34,
+      "fp": 106,
+      "fn": 45,
+      "precision": 0.24285714285714285,
+      "recall": 0.43037974683544306,
+      "f1": 0.3105022831050228,
+      "count_mae": 0.46319018404907975,
+      "predicted": 140,
+      "labels": 79
+    },
+    "orange": {
+      "tp": 465,
+      "fp": 689,
+      "fn": 512,
+      "precision": 0.40294627383015597,
+      "recall": 0.4759467758444217,
+      "f1": 0.4364148287189113,
+      "count_mae": 2.432515337423313,
+      "predicted": 1154,
+      "labels": 977
+    }
+  },
+  "macro_f1": 0.353912387244356,
+  "count_mae_per_class": 1.3803680981595092,
+  "count_mae_formula": "sum over N images and 4 classes of abs(predicted_count - labeled_count) / (4*N)",
+  "mean_inference_seconds": 0.03131341181682606,
+  "device": "cpu",
+  "hardware": "arm64",
+  "torch": "2.15.0",
+  "notes": "External validation only; not own held-out evaluation or organizer result. Fixed app confidence, not selected on own val. Dense hard-source labels may be incomplete."
+}

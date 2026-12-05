@@ -1,0 +1,74 @@
+{
+  "dataset": "dfv16_external_val",
+  "images": 453,
+  "model_config": {
+    "model_name": "YOLO11n · целые фрукты v6",
+    "weights": "models/fruit-yolo11n-whole-v6.pt",
+    "sha256": "c009b418b91faf1bab8fa620adec8361e026b483bd156d5e42ea27dc99b3f661",
+    "imgsz": 640,
+    "confidence_threshold": 0.25,
+    "device": "cpu",
+    "nms_iou": 0.7,
+    "max_det": 300
+  },
+  "match_iou": 0.5,
+  "nms_iou": 0.7,
+  "max_det": 300,
+  "map_confidence_floor": 0.001,
+  "mAP50": 0.9985841668441724,
+  "mAP50_95": 0.9693831596228157,
+  "classes": {
+    "apple": {
+      "tp": 279,
+      "fp": 1,
+      "fn": 1,
+      "precision": 0.9964285714285714,
+      "recall": 0.9964285714285714,
+      "f1": 0.9964285714285714,
+      "count_mae": 0.004415011037527594,
+      "predicted": 280,
+      "labels": 280
+    },
+    "banana": {
+      "tp": 123,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "count_mae": 0.0,
+      "predicted": 123,
+      "labels": 123
+    },
+    "pear": {
+      "tp": 210,
+      "fp": 2,
+      "fn": 1,
+      "precision": 0.9905660377358491,
+      "recall": 0.995260663507109,
+      "f1": 0.9929078014184397,
+      "count_mae": 0.006622516556291391,
+      "predicted": 212,
+      "labels": 211
+    },
+    "orange": {
+      "tp": 122,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "count_mae": 0.0,
+      "predicted": 122,
+      "labels": 122
+    }
+  },
+  "macro_f1": 0.9973340932117528,
+  "count_mae_per_class": 0.0027593818984547464,
+  "count_mae_formula": "sum over N images and 4 classes of abs(predicted_count - labeled_count) / (4*N)",
+  "mean_inference_seconds": 0.040289477674931976,
+  "device": "cpu",
+  "hardware": "arm64",
+  "torch": "2.15.0",
+  "notes": "External validation only; not own held-out evaluation or organizer result. Fixed app confidence, not selected on own val. Dense hard-source labels may be incomplete."
+}

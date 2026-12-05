@@ -1,0 +1,5 @@
+1/1 empty.png
+1/2 broken.jpg
+2/2 empty.png
+Incomplete run: see run.json. Errors are not zero detections.
+PASS: real checkpoint, blank detection, SQLite persistence, selected CSV, corrupt input and batch errors

@@ -1,0 +1,8 @@
+{
+  "model_name": "YOLO11n · DFV16 (до исправления данных)",
+  "weights": "models/fruit-yolo11n-dfv16.pt",
+  "sha256": "ee9c28f3becb62f9cf9791b223076b01c5209e64e0dfe2ab4ef8b749e6061c44",
+  "imgsz": 640,
+  "confidence_threshold": 0.25,
+  "device": "cpu"
+}

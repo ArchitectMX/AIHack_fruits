@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+
+message: "If you use this dataset, please cite the public dataset record."
+
+title: "Duhok-FruitVeg16 Dataset (DFV16)"
+doi: "10.5281/zenodo.22783222"
+
+type: dataset
+
+version: "1.0"
+
+authors:
+
+  - family-names: "Abdulghani"
+
+    given-names: "Batool Abdulsatar"
+
+    orcid: "https://orcid.org/0009-0000-4977-0493"
+
+    affiliation: "Duhok Polytechnic University, Technical College of Engineering, Cybersecurity Engineering Department"
+
+license: CC-BY-4.0

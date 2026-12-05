@@ -1,0 +1,117 @@
+{
+  "candidate": {
+    "name": "YOLO11n · целые фрукты v6 + дообучение",
+    "weights": "models/fruit-yolo11n-whole-v6-refine.pt",
+    "sha256": "38c85a9433c720754461feb115841749dd0e0b130e0a0791f91bffde9976244a",
+    "starting_checkpoint": "models/fruit-yolo11n-whole-v6.pt",
+    "starting_sha256": "c009b418b91faf1bab8fa620adec8361e026b483bd156d5e42ea27dc99b3f661"
+  },
+  "training": {
+    "framework": "Ultralytics 8.4.226",
+    "torch": "2.15.0",
+    "device": "Apple M1 Pro MPS",
+    "epochs_requested": 20,
+    "epochs_completed": 15,
+    "best_epoch": 9,
+    "patience": 6,
+    "imgsz": 640,
+    "batch": 8,
+    "optimizer": "AdamW",
+    "lr0": 2.5e-05,
+    "seed": 42,
+    "deterministic": false,
+    "train_images": 1128,
+    "validation_images": 34,
+    "training_additions_from_companion_archive": 60,
+    "excluded_exact_duplicates": 6
+  },
+  "protocol": {
+    "confidence_threshold": 0.25,
+    "nms_iou": 0.7,
+    "max_det": 300,
+    "match_iou": 0.5,
+    "same_34_image_development_split": true,
+    "warning": "Not a blind test: the 34 images were used for Ultralytics validation/early stopping and the baseline had earlier been evaluated on the companion set. External dense annotations may be incomplete; this is not an organizer score."
+  },
+  "development_comparison_34_images": {
+    "v6": {
+      "dataset": "friend_finetune_v1_baseline_v6_val34",
+      "images": 34,
+      "match_iou": 0.5,
+      "nms_iou": 0.7,
+      "max_det": 300,
+      "map_confidence_floor": 0.001,
+      "mAP50": 0.7384612902212883,
+      "mAP50_95": 0.5575947400664366,
+      "macro_f1": 0.5654520917678812,
+      "count_mae_per_class": 0.40441176470588236,
+      "count_mae_formula": "sum over N images and 4 classes of abs(predicted_count - labeled_count) / (4*N)",
+      "mean_inference_seconds": 0.034038966956466216,
+      "device": "cpu",
+      "hardware": "arm64",
+      "torch": "2.15.0",
+      "notes": "External validation only; not own held-out evaluation or organizer result. Fixed app confidence, not selected on own val. Dense hard-source labels may be incomplete."
+    },
+    "candidate": {
+      "dataset": "friend_finetune_v1_candidate_best_val34",
+      "images": 34,
+      "match_iou": 0.5,
+      "nms_iou": 0.7,
+      "max_det": 300,
+      "map_confidence_floor": 0.001,
+      "mAP50": 0.7798668715138535,
+      "mAP50_95": 0.6070437290041097,
+      "macro_f1": 0.6321410510755825,
+      "count_mae_per_class": 0.3235294117647059,
+      "count_mae_formula": "sum over N images and 4 classes of abs(predicted_count - labeled_count) / (4*N)",
+      "mean_inference_seconds": 0.035681280547150356,
+      "device": "cpu",
+      "hardware": "arm64",
+      "torch": "2.15.0",
+      "notes": "External validation only; not own held-out evaluation or organizer result. Fixed app confidence, not selected on own val. Dense hard-source labels may be incomplete."
+    },
+    "class_f1": {
+      "apple": {
+        "v6": 0.631578947368421,
+        "candidate": 0.7333333333333333
+      },
+      "banana": {
+        "v6": 0.5789473684210527,
+        "candidate": 0.6341463414634146
+      },
+      "pear": {
+        "v6": 0.3333333333333333,
+        "candidate": 0.42424242424242425
+      },
+      "orange": {
+        "v6": 0.717948717948718,
+        "candidate": 0.7368421052631579
+      }
+    }
+  },
+  "empty_scene_diagnostic_6_images": {
+    "v6_false_boxes": 9,
+    "candidate_false_boxes": 5,
+    "v6_images_with_false_detections": 5,
+    "candidate_images_with_false_detections": 5
+  },
+  "dfv16_regression_check_453_images": {
+    "v6": {
+      "mAP50": 0.9985841668441724,
+      "mAP50_95": 0.9693831596228157,
+      "macro_f1": 0.9973338966,
+      "count_mae_per_class": 0.0027593819
+    },
+    "candidate": {
+      "mAP50": 0.9970481587632447,
+      "mAP50_95": 0.9671257188611241,
+      "macro_f1": 0.9958779062099001,
+      "count_mae_per_class": 0.003863134657836645
+    }
+  },
+  "artifacts": {
+    "training_log": "reports/training-v6-friend-refine/results.csv",
+    "full metrics and caveats": "reports/friend-refinement-v1.json",
+    "data/images": "not included in Git"
+  }
+}

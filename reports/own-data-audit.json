@@ -1,0 +1,45 @@
+{
+  "confirmed_own_images": 106,
+  "positive_images": 106,
+  "negative_images": 0,
+  "split_images": {
+    "train": 106,
+    "val": 0
+  },
+  "train_boxes": {
+    "apple": 37,
+    "banana": 126,
+    "pear": 22,
+    "orange": 28
+  },
+  "own_validation_boxes": {
+    "apple": 0,
+    "banana": 0,
+    "pear": 0,
+    "orange": 0
+  },
+  "series": "own_20261204_kitchen_session; one series, entirely in train",
+  "checks": {
+    "total_images_ge_200": false,
+    "positive_images_ge_160": false,
+    "negative_images_ge_40": false,
+    "train_images_ge_150": false,
+    "train_negatives_ge_30": false,
+    "own_val_images_ge_50": false,
+    "own_val_negatives_ge_10": false,
+    "apple_all_boxes_ge_60": false,
+    "apple_train_boxes_ge_40": false,
+    "apple_val_boxes_ge_15": false,
+    "banana_all_boxes_ge_60": true,
+    "banana_train_boxes_ge_40": true,
+    "banana_val_boxes_ge_15": false,
+    "pear_all_boxes_ge_60": false,
+    "pear_train_boxes_ge_40": false,
+    "pear_val_boxes_ge_15": false,
+    "orange_all_boxes_ge_60": false,
+    "orange_train_boxes_ge_40": false,
+    "orange_val_boxes_ge_15": false
+  },
+  "all_quotas_met": false,
+  "notes": "Confirmed local 106-photo collection only. Exact duplicates absent; near-neighbor eligibility not certified. Do not manufacture held-out val from photos already used for training."
+}

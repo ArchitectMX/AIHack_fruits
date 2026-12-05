@@ -4,7 +4,7 @@ import math
 from datetime import datetime, timezone
 from uuid import uuid4
 
-from PIL import Image, ImageDraw, ImageFont, ImageOps
+from PIL import Image, ImageDraw, ImageFont, ImageOps, JpegImagePlugin, PngImagePlugin
 
 # Order and IDs are the public 1-based IDs, not YOLO label IDs.
 FRUITS = {
@@ -19,8 +19,16 @@ FRUITS = {
 def read_image(raw):
     if len(raw) > 20 * 1024**2:
         raise ValueError("Размер файла превышает 20 МБ.")
+    # Use explicit decoders: Ultralytics patches Image.open with HEIF fallback,
+    # which can try importing/installing HEIF on corrupt JPEG/PNG input.
+    if raw.startswith(b"\xff\xd8"):
+        decoder = JpegImagePlugin.JpegImageFile
+    elif raw.startswith(b"\x89PNG\r\n\x1a\n"):
+        decoder = PngImagePlugin.PngImageFile
+    else:
+        raise ValueError("Не удалось прочитать фото. Проверьте файл JPEG или PNG.")
     try:
-        with Image.open(io.BytesIO(raw), formats=("JPEG", "PNG")) as im:
+        with decoder(io.BytesIO(raw)) as im:
             if im.width * im.height > 25_000_000:
                 raise ValueError("Уменьшите разрешение до 25 мегапикселей.")
             if getattr(im, "is_animated", False):
@@ -61,8 +69,11 @@ def analyze(raw, filename, mode):
         from app.pretrained import predict
         detector = "YOLO11n-COCO"
     elif mode == "model":
-        from ml.detector import predict
-        detector = "ml.detector"
+        from importlib import import_module
+        module = import_module("ml.detector")
+        predict = module.predict
+        name = getattr(module, "model_name", None)
+        detector = name() if callable(name) else "ml.detector"
     else:
         raise ValueError("Неизвестный режим.")
     predictions = validate(predict(image), *image.size)

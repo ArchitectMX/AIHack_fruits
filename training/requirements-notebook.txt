@@ -1,0 +1,3 @@
+-r ../requirements-pretrained.txt
+PyYAML
+ipykernel
