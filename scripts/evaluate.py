@@ -55,7 +55,7 @@ def main():
    macro_f1=float(np.mean([v['f1'] for v in classes.values()])),count_mae_per_class=float(stats[:,3].sum()/(4*len(files))),
    count_mae_formula='sum over N images and 4 classes of abs(predicted_count - labeled_count) / (4*N)',
    mean_inference_seconds=float(np.mean(latencies)),device='cpu',hardware=platform.machine(),torch=torch.__version__,
-   notes='External validation only; not own held-out evaluation or organizer result. Fixed app confidence, not selected on own val. Dense hard-source labels may be incomplete.')
+   notes='Evaluation at configured app settings. Independence and annotation quality depend on the input dataset; not organizer results. mAP uses raw model output before optional cross-class post-NMS; working-point P/R/F1/count use app predict().')
  args.output.parent.mkdir(exist_ok=True,parents=True);args.output.write_text(json.dumps(report,ensure_ascii=False,indent=2));print(json.dumps(report,ensure_ascii=False,indent=2))
 
 if __name__=='__main__':main()

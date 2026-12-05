@@ -1,0 +1,75 @@
+{
+  "dataset": "fruits_timur_tuned",
+  "images": 121,
+  "model_config": {
+    "model_name": "YOLO11n · целые фрукты v6 + дообучение",
+    "weights": "models/fruit-yolo11n-whole-v6-refine.pt",
+    "sha256": "38c85a9433c720754461feb115841749dd0e0b130e0a0791f91bffde9976244a",
+    "imgsz": 640,
+    "confidence_threshold": 0.45,
+    "device": "cpu",
+    "nms_iou": 0.7,
+    "max_det": 300,
+    "cross_class_nms": true
+  },
+  "match_iou": 0.5,
+  "nms_iou": 0.7,
+  "max_det": 300,
+  "map_confidence_floor": 0.001,
+  "mAP50": 0.9333414654023808,
+  "mAP50_95": 0.771545477734889,
+  "classes": {
+    "apple": {
+      "tp": 84,
+      "fp": 0,
+      "fn": 7,
+      "precision": 1.0,
+      "recall": 0.9230769230769231,
+      "f1": 0.96,
+      "count_mae": 0.05785123966942149,
+      "predicted": 84,
+      "labels": 91
+    },
+    "banana": {
+      "tp": 58,
+      "fp": 6,
+      "fn": 11,
+      "precision": 0.90625,
+      "recall": 0.8405797101449275,
+      "f1": 0.8721804511278195,
+      "count_mae": 0.09090909090909091,
+      "predicted": 64,
+      "labels": 69
+    },
+    "pear": {
+      "tp": 44,
+      "fp": 8,
+      "fn": 5,
+      "precision": 0.8461538461538461,
+      "recall": 0.8979591836734694,
+      "f1": 0.8712871287128713,
+      "count_mae": 0.09090909090909091,
+      "predicted": 52,
+      "labels": 49
+    },
+    "orange": {
+      "tp": 35,
+      "fp": 0,
+      "fn": 5,
+      "precision": 1.0,
+      "recall": 0.875,
+      "f1": 0.9333333333333333,
+      "count_mae": 0.04132231404958678,
+      "predicted": 35,
+      "labels": 40
+    }
+  },
+  "macro_f1": 0.9092002282935061,
+  "count_mae_per_class": 0.07024793388429752,
+  "count_mae_formula": "sum over N images and 4 classes of abs(predicted_count - labeled_count) / (4*N)",
+  "mean_inference_seconds": 0.032679538229049364,
+  "device": "cpu",
+  "hardware": "arm64",
+  "torch": "2.15.0",
+  "notes": "Development evaluation after selecting confidence 0.45 and cross-class NMS IoU 0.7 on this set. Not an independent test; 79 of 121 images were AI-labeled without documented independent manual review. mAP describes raw model output before the additional cross-class NMS. Working-point metrics use the app adapter."
+}

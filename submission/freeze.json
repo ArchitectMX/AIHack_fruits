@@ -1,21 +1,22 @@
 {
-  "created_at": "2026-12-05T15:40:08.158435+00:00",
+  "created_at": "2026-12-05T17:10:44.498563+00:00",
   "model_config": {
     "model_name": "YOLO11n · целые фрукты v6 + дообучение",
     "weights": "models/fruit-yolo11n-whole-v6-refine.pt",
     "sha256": "38c85a9433c720754461feb115841749dd0e0b130e0a0791f91bffde9976244a",
     "imgsz": 640,
-    "confidence_threshold": 0.25,
+    "confidence_threshold": 0.45,
     "device": "cpu",
     "nms_iou": 0.7,
-    "max_det": 300
+    "max_det": 300,
+    "cross_class_nms": true
   },
   "pipeline_sha256": {
-    "ml/detector.py": "af8d0538b8f7f659cc82bcbd1ec989143db28fcdc8a73214eaa3b076df11f519",
+    "ml/detector.py": "a5e1b745f687630d09da38158439e3a0878f7fc96ac837d3a240d0d3eaef5b46",
     "app/scenes.py": "a114bc282d83ed10de24594f7f7aa135a40a1c41b0b15b547b621cabdcc9f819",
     "scripts/batch_predict.py": "c68aa8ab270c318de60af73ad4acba40825559811f69ac19a7234894c8100932"
   },
-  "threshold_selection": "Fixed 0.25 from the prior app version; not optimized on the companion development split. No independent team-shot validation is available.",
+  "threshold_selection": "Confidence 0.45 and cross-class NMS IoU 0.7 selected on 121 team photos. Checked on companion dev34 and 114 DFV16 validation images. These are development results, not independent test metrics. See reports/inference-experiment-timur.json and reports/inference-confirmation.json.",
   "organizer_data_used": false,
   "versions": {
     "python": "3.12.13",

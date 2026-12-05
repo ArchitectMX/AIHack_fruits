@@ -58,8 +58,13 @@ def predict(image):
         verbose=False,
     )
     result, = results
+    boxes = result.boxes.data
+    if config.get("cross_class_nms", False) and len(boxes):
+        from torchvision.ops import nms
+        keep = nms(boxes[:, :4], boxes[:, 4], float(config.get("nms_iou", 0.7)))
+        boxes = boxes[keep]
     output = []
-    for x1, y1, x2, y2, confidence, raw_id in result.boxes.data.tolist():
+    for x1, y1, x2, y2, confidence, raw_id in boxes.tolist():
         class_id = int(raw_id) + 1
         class_name = {1: "apple", 2: "banana", 3: "pear", 4: "orange"}[class_id]
         output.append({
