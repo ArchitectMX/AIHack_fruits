@@ -6,14 +6,18 @@ import sqlite3
 import sys
 import tempfile
 import unittest
+from contextlib import closing
 from pathlib import Path
 from types import SimpleNamespace
 from unittest.mock import Mock, patch
 
+import numpy  # Load native modules before temporary sys.modules patches in UI tests.
+import pandas
 from PIL import Image
 from streamlit.testing.v1 import AppTest
 
 from app import store
+from app.nutrition import portion
 from app.scenes import analyze, counts, preview, read_image, validate
 
 
@@ -73,14 +77,14 @@ class JournalTest(unittest.TestCase):
         self.assertEqual(store.as_csv([first]), store.export(self.db, [first["id"]]))
 
     def test_legacy_demo_stays_hidden(self):
-        with sqlite3.connect(self.db) as db:
+        with closing(sqlite3.connect(self.db)) as db, db:
             db.execute("CREATE TABLE scenes (id TEXT PRIMARY KEY, created_at, filename, mode, width, height, image)")
             db.execute("INSERT INTO scenes (id,mode) VALUES ('old', 'demo')")
         store.save(self.db, self.scene("fruit.png"))
         self.assertEqual(len(store.history(self.db)), 1)
         with self.assertRaises(ValueError):
             store.export(self.db, ["old"])
-        with sqlite3.connect(self.db) as db:
+        with closing(sqlite3.connect(self.db)) as db:
             self.assertEqual(db.execute("SELECT count(*) FROM scenes").fetchone()[0], 2)
 
     def test_transaction_rollback(self):
@@ -89,6 +93,66 @@ class JournalTest(unittest.TestCase):
         with self.assertRaises(sqlite3.IntegrityError):
             store.save(self.db, scene)
         self.assertEqual(store.history(self.db), [])
+
+    def test_portion_persistence_edit_and_export(self):
+        scene = self.scene("pear.png")
+        scene["portion"] = portion({"pear": 150})
+        store.save(self.db, scene)
+        self.assertEqual(store.load(self.db, scene["id"])["portion"], scene["portion"])
+        changed = portion({"pear": 200})
+        store.update_portion(self.db, scene["id"], changed)
+        loaded = store.load(self.db, scene["id"])
+        self.assertEqual(loaded["portion"], changed)
+        self.assertEqual(loaded["detections"], scene["detections"])
+        self.assertEqual(changed["totals"]["kcal"], 114)
+        row, = csv.DictReader(io.StringIO(store.export(self.db, [scene["id"]]).decode("utf-8-sig")), delimiter=";")
+        self.assertEqual(json.loads(row["portion"]), changed)
+        self.assertEqual(len(store.history(self.db)), 1)
+        for grams in ({"pear": -1}, {"pear": float("nan")}, {"unknown": 50}):
+            with self.assertRaises(ValueError):
+                portion(grams)
+
+    def test_history_search_class_and_order(self):
+        first = self.scene("ГРУША.png")
+        first["created_at"] = "2026-12-04T10:00:00+00:00"
+        second = self.scene("empty.png", empty=True)
+        second["created_at"] = "2026-12-05T10:00:00+00:00"
+        for scene in (first, second):
+            store.save(self.db, scene)
+        self.assertEqual([r["id"] for r in store.history(self.db)], [second["id"], first["id"]])
+        self.assertEqual([r["id"] for r in store.history(self.db, order="oldest")], [first["id"], second["id"]])
+        self.assertEqual(len(store.history(self.db, search="груша", class_id=3)), 1)
+        self.assertEqual(store.history(self.db, class_id=1), [])
+        self.assertEqual(store.load(self.db, first["id"])["portion"], {})
+
+    def test_mass_ui_save_and_edit_without_another_prediction(self):
+        detector = Mock(return_value=[dict(class_id=3, class_name="pear", confidence=.87, xyxy=[2.,4.,15.,20.])])
+        with patch.dict(os.environ, FRUITS_MODE="model", FRUITS_DB=str(self.db)), patch.dict(
+            sys.modules, {"ml.detector": SimpleNamespace(predict=detector)}
+        ), patch("app.voice.speak", side_effect=FileNotFoundError("Test audio disabled")):
+            screen = self.ui()
+            screen.file_uploader[0].upload("pear.png", self.raw, "image/png").run()
+            self.assertFalse(screen.exception)
+            self.assertEqual(screen.number_input[0].step, 10)
+            self.assertEqual(screen.number_input[0].value, 0)
+            screen.number_input[0].increment().run()
+            self.assertEqual(screen.number_input[0].value, 10)
+            screen.text_input[0].set_value('Мои груши; "ужин"').run()
+            screen.number_input[0].set_value(150).run()
+            screen.button[0].click().run()
+            saved, = store.history(self.db)
+            self.assertEqual(store.load(self.db, saved["id"])["portion"], portion({"pear": 150}))
+            self.assertEqual(saved["filename"], 'Мои груши; _ужин_.png')
+            exported, = csv.DictReader(io.StringIO(store.export(self.db, [saved["id"]]).decode("utf-8-sig")), delimiter=";")
+            self.assertEqual(exported["filename"], saved["filename"])
+            self.assertTrue(screen.button[0].disabled)
+            screen.number_input[0].set_value(200).run()
+            self.assertFalse(screen.button[0].disabled)
+            screen.button[0].click().run()
+            self.assertFalse(screen.exception)
+            self.assertEqual(store.load(self.db, saved["id"])["portion"], portion({"pear": 200}))
+            self.assertEqual(len(store.history(self.db)), 1)
+            detector.assert_called_once()
 
     def ui(self):
         screen = AppTest.from_file(str(Path(__file__).resolve().parents[2] / "app/main.py"), default_timeout=15).run()
@@ -99,7 +163,7 @@ class JournalTest(unittest.TestCase):
         detector = Mock(return_value=[])
         with patch.dict(os.environ, FRUITS_MODE="model", FRUITS_DB=str(self.db)), patch.dict(
             sys.modules, {"ml.detector": SimpleNamespace(predict=detector)}
-        ):
+        ), patch("app.voice.speak", side_effect=FileNotFoundError("Test audio disabled")):
             screen = self.ui()
             screen.file_uploader[0].upload("empty.png", self.raw, "image/png").run()
             screen.button[0].click().run()

@@ -1,21 +1,21 @@
 <style>
-.voice {max-width:360px; font-family:var(--st-font,system-ui); color:#eeeef9;}
-.player {display:flex; align-items:center; gap:11px; padding:11px 12px; border:1px solid #46465e; background:#252533; border-radius:12px;}
+.voice {max-width:360px; font-family:var(--st-font,system-ui); color:#eaf0f6;}
+.player {display:flex; align-items:center; gap:11px; padding:11px 12px; border:1px solid #344d60; background:#1b2c3b; border-radius:12px;}
 button {cursor:pointer; font:inherit; border:0;}
 button:hover {filter:brightness(1.13);}
-button:focus-visible, .track:focus-within {outline:2px solid #fff; outline-offset:3px;}
-.play {display:grid; place-items:center; border-radius:50%; width:42px; height:42px; flex-shrink:0; background:#c2bbff;}
-.play::before {content:""; border:8px solid transparent; border-left:12px solid #242435; border-right:none; margin-left:4px;}
-.play.playing::before {border:solid #242435; border-width:0 4px; width:5px; height:15px; margin:0; box-sizing:content-box;}
+button:focus-visible, .track:focus-within {outline:2px solid #8cd4f5; outline-offset:3px;}
+.play {display:grid; place-items:center; border-radius:50%; width:42px; height:42px; flex-shrink:0; background:#8cd4f5;}
+.play::before {content:""; border:8px solid transparent; border-left:12px solid #122230; border-right:none; margin-left:4px;}
+.play.playing::before {border:solid #122230; border-width:0 4px; width:5px; height:15px; margin:0; box-sizing:content-box;}
 .body {flex:1; min-width:0;}
 .label {display:flex; justify-content:space-between; align-items:center; font-size:14px;}
-small {color:#cdcbe4; font-variant-numeric:tabular-nums;}
+small {color:#acbdcd; font-variant-numeric:tabular-nums;}
 .track {position:relative;}
 .wave {display:flex; height:22px; align-items:center; justify-content:space-between;}
-.wave i {width:2%; min-height:2px; border-radius:3px; background:#858299;}
-.wave .played {background:#cec7ff;}
+.wave i {width:2%; min-height:2px; border-radius:3px; background:#537086;}
+.wave .played {background:#8cd4f5;}
 input {position:absolute; inset:0; width:100%; opacity:0; cursor:pointer; margin:0;}
-.speed {color:#dedaff; background:#38384e; border-radius:8px; min-width:44px; height:32px; padding:0 3px; font-size:13px;}
+.speed {color:#eaf0f6; background:#2b4255; border-radius:8px; min-width:44px; height:32px; padding:0 3px; font-size:13px;}
 .transcript:not(.visible) {position:absolute; width:1px; height:1px; clip-path:inset(50%); overflow:hidden;}
 @container (max-width:245px) {small {display:none;} .player {padding:8px; gap:7px;}}
 .voice {container-type:inline-size;}

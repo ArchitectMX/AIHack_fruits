@@ -1,36 +1,52 @@
-.block-container {max-width:1040px; padding:clamp(3.5rem,10vh,7rem) 3rem 4rem;}
-[data-testid="stPageLink"] a {color:#efbad6; font-weight:600; margin-bottom:8px;}
-h1 {margin:4px 0 0 !important; font-size:clamp(1.7rem,3vw,2.25rem) !important; letter-spacing:-.035em; padding:0 !important; line-height:1.15 !important;}
-.empty, .st-key-preview img {background:#202229; border:1px solid #414259; border-radius:12px;}
-.empty {aspect-ratio:1.65; display:grid; place-items:center;}
-.st-key-preview img {object-fit:contain; max-height:58vh;}
-.muted, .zero {color:#afb1c0;}
-.counts {display:grid; grid-template-columns:repeat(4,1fr); gap:12px; padding-top:5px;}
-.counts b {margin-left:4px;}
-.counts a {display:block; font-size:14px; color:#bdbeca;}
-.st-key-gallery img {height:170px; object-fit:contain; background:#121418; border-radius:6px;}
-.filename {font-weight:600; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;}
-.st-key-gallery [data-testid="stVerticalBlockBorderWrapper"] {background:#202229;}
-[data-testid="stFileUploaderDropzone"] {background:#20272b; border:1px dashed #54746e; border-radius:12px;
-    padding:24px 14px; flex-direction:column; justify-content:center; align-items:center; gap:10px;}
-[data-testid="stFileUploaderDropzone"] button[kind="secondary"] {background:#65ddcd; border:0;
-    color:#122726; border-radius:8px; padding:12px 23px;}
-[data-testid="stFileUploaderDropzone"] button[kind="secondary"]:hover {background:#87eada;}
+.block-container {max-width:1120px; padding:clamp(3.5rem,8vh,5rem) 2.5rem 4rem;}
+.brand {font-size:1.15rem; font-weight:750; letter-spacing:-.02em; color:#8cd4f5;}
+[data-testid="stPageLink"] a p {color:#8cd4f5; font-weight:650;}
+h1 {margin:4px 0 0 !important; font-size:clamp(1.65rem,3vw,2.25rem) !important; letter-spacing:-.035em; padding:0 !important; line-height:1.15 !important;}
+.empty, .st-key-preview img {background:#1c2430; border:1px solid #344354; border-radius:16px;}
+.empty {aspect-ratio:1.9; display:grid; place-items:center; background:radial-gradient(ellipse at 50% 35%,#253c50,#1c2430 75%);}
+.st-key-preview img {object-fit:contain; max-height:60vh;}
+.muted {color:#a5b4c5;}
+.counts {display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px;}
+.count-card {display:grid; gap:4px; padding:10px 12px; background:#202b38; border:1px solid #344354;
+  border-top:3px solid var(--fruit-color); border-radius:10px; min-width:0;}
+.count-card span {font-size:.875rem; overflow-wrap:anywhere;}
+.count-card b {font-size:1.45rem; line-height:1.1; font-variant-numeric:tabular-nums;}
+.count-card.zero {color:#a5b4c5; background:#1b222d; border-top-color:#46576b;}
+.st-key-gallery img {height:170px; object-fit:contain; background:#1c2430; border-radius:8px;}
+.filename {font-weight:650; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;}
+[data-testid="stFileUploaderDropzone"] {background:#1b2c3b; border:1px dashed #527c97; border-radius:16px;
+  padding:22px 14px; flex-direction:column; justify-content:center; align-items:center; gap:10px;}
+[data-testid="stFileUploaderDropzone"] button[kind="secondary"] {background:#8cd4f5; border:0;
+  color:#122230; border-radius:9px; padding:10px 18px;}
+[data-testid="stFileUploaderDropzone"] button[kind="secondary"]:hover {background:#b0e5ff;}
 [data-testid="stFileUploaderDropzone"] button p {font-size:0;}
-[data-testid="stFileUploaderDropzone"] button p::after {content:"Загрузить фото"; font-size:17px; font-weight:650;}
+[data-testid="stFileUploaderDropzone"] button p::after {content:"Загрузить фото"; font-size:16px; font-weight:650;}
 [data-testid="stFileUploaderDropzoneInstructions"] > div {display:none;}
-[data-testid="stFileUploaderDropzoneInstructions"]::after {content:"JPEG или PNG до 20 МБ"; font-size:14px; color:#b3c7c6;}
-[data-testid="stDownloadButton"] button:not(:disabled) {border-color:#80c896; color:#a9e8ba; background:#202b27;}
-.st-key-actions [data-testid="stDownloadButton"] button {min-height:56px;}
-@media(max-width:810px) {
-    .block-container {padding:3.25rem 1.25rem;}
-    .counts {grid-template-columns:repeat(2,1fr);}
-    .empty img {width:90px;}
-}
-[data-testid="stPageLink"] a p {color:#efbad6; font-size:17px;}
-[data-testid="stFileUploaderDropzone"]:has([kind="secondary"]) {display:grid; justify-items:center;}
-[data-testid="stFileUploaderDropzone"] button[aria-label="Add files"] {width:auto; padding:5px 12px; height:36px; color:#82e3d5;}
+[data-testid="stFileUploaderDropzoneInstructions"]::after {content:"JPEG или PNG до 20 МБ"; font-size:14px; color:#afc4d5;}
+[data-testid="stFileUploaderDropzone"] button[aria-label="Add files"] {width:auto; padding:5px 12px; height:36px; color:#8cd4f5;}
 [data-testid="stFileUploaderDropzone"] button[aria-label="Add files"]::after {content:"Другое фото"; white-space:nowrap; margin-left:5px;}
-@media (max-width:640px) {
-    [data-testid="stHorizontalBlock"]:has(> [data-testid="stColumn"] .st-key-actions) {flex-direction:column-reverse;}
+@media (max-width:850px) {
+  .block-container {padding:3.25rem 1.25rem;}
+  .counts {grid-template-columns:repeat(2,minmax(0,1fr));}
+  .empty img {width:90px;}
 }
+@media (max-width:640px) {
+  [data-testid="stHorizontalBlock"]:has(> [data-testid="stColumn"] .st-key-actions) {flex-direction:column-reverse;}
+}
+
+button[kind="primary"] {color:#122230; font-weight:650;}
+[data-testid="stExpander"] {border-color:#344354;}
+
+.confidence-table {padding:10px 0 4px; font-size:.94rem; font-weight:550;}
+.confidence-head, .confidence-row {display:grid; grid-template-columns:minmax(90px,1fr) minmax(140px,1.3fr); gap:18px; align-items:center; padding:9px 12px;}
+.confidence-head {font-size:.8rem; color:#a5b4c5; font-weight:600; padding-top:0;}
+.confidence-row {border-radius:8px;}
+.confidence-row:nth-child(even) {background:#1c2430;}
+.confidence-cell {display:flex; align-items:center; gap:12px; min-width:0;}
+.confidence-track {position:relative; flex:1; height:10px; background:#344354; border-radius:20px; overflow:hidden;}
+.confidence-fill {position:absolute; inset:0; background:linear-gradient(90deg,#eb727a 0%,#edc576 50%,#6acb9b 100%); border-radius:20px;}
+.confidence-value {font-variant-numeric:tabular-nums; min-width:40px; text-align:right; font-weight:600;}
+.st-key-history_search [data-baseweb="input"] {position:relative;}
+.st-key-history_search input {padding-right:36px !important;}
+.st-key-history_search [data-testid="stTextInputRootElement"] > div:first-child:has([data-testid="stIconMaterial"]) {position:absolute; right:12px; z-index:1; pointer-events:none;}
+[data-testid="stSelectbox"] [role="combobox"] {cursor:pointer;}

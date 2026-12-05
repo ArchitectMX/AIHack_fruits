@@ -17,7 +17,6 @@ PYTHON = ENV / ("Scripts/python.exe" if os.name == "nt" else "bin/python")
 STAMP = ENV / ".fruits-requirements"
 URLS = {
     "yolo11n.pt": "https://github.com/ultralytics/assets/releases/download/v8.3.0/yolo11n.pt",
-    "v5_6_ru.pt": "https://models.silero.ai/models/tts/ru/v5_6_ru.pt",
 }
 
 
@@ -57,7 +56,7 @@ def install(mode):
     cpu_index = (sys.platform.startswith("linux") or os.name == "nt") and platform.machine().lower() in {
         "x86_64", "amd64",
     }
-    # PyTorch is also needed for Silero. Prefer the smaller CPU wheels on x64.
+    # Prefer the smaller CPU wheels on x64 for local detection.
     torch_args = ["torch"]
     if mode == "pretrained":
         torch_args.append("torchvision")
@@ -97,9 +96,6 @@ def download(path, expected):
 
 def fetch_weights(mode):
     sys.path.insert(0, str(ROOT))
-    from app import voice
-
-    download(voice.WEIGHTS, voice.SHA256)
     if mode == "pretrained":
         from app import pretrained
 

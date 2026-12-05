@@ -9,7 +9,7 @@ from pathlib import Path
 from app.scenes import FRUITS, counts
 
 DEFAULT_DB = Path(__file__).resolve().parents[1] / "data" / "journal.sqlite3"
-FIELDS = "id, created_at, filename, mode, width, height, detector"
+FIELDS = "id, created_at, filename, mode, width, height, detector, portion"
 
 
 @contextmanager
@@ -36,16 +36,18 @@ def connect(path):
         with db:
             if "detector" not in {r["name"] for r in db.execute("PRAGMA table_info(scenes)")}:
                 db.execute("ALTER TABLE scenes ADD COLUMN detector TEXT NOT NULL DEFAULT 'unknown'")
+            if "portion" not in {r["name"] for r in db.execute("PRAGMA table_info(scenes)")}:
+                db.execute("ALTER TABLE scenes ADD COLUMN portion TEXT NOT NULL DEFAULT '{}'")
             yield db
 
 
 def save(path, scene):
     with connect(path) as db:
         inserted = db.execute("""
-            INSERT INTO scenes(id, created_at, filename, mode, width, height, image, detector)
-            VALUES (:id, :created_at, :filename, :mode, :width, :height, :image, :detector)
+            INSERT INTO scenes(id, created_at, filename, mode, width, height, image, detector, portion)
+            VALUES (:id, :created_at, :filename, :mode, :width, :height, :image, :detector, :portion)
             ON CONFLICT(id) DO NOTHING
-        """, scene)
+        """, dict(scene, portion=json.dumps(scene.get("portion", {}), allow_nan=False)))
         if inserted.rowcount:
             db.executemany("INSERT INTO detections VALUES (?,?,?,?,?,?,?,?)", (
                 (scene["id"], i, d["class_id"], d["confidence"], *d["xyxy"])
@@ -53,10 +55,23 @@ def save(path, scene):
             ))
 
 
-def history(path):
+def update_portion(path, key, portion, filename=None):
+    with connect(path) as db:
+        updated = db.execute("UPDATE scenes SET portion = ?, filename = COALESCE(?, filename) WHERE id = ? AND mode = 'model'",
+                             (json.dumps(portion, allow_nan=False), filename, key))
+        if not updated.rowcount:
+            raise ValueError("Запись отсутствует.")
+
+
+def history(path, search="", class_id=None, order="newest"):
+    ordering = "ASC" if order == "oldest" else "DESC"
     with connect(path) as db:
         return [dict(row) for row in db.execute(
-            f"SELECT {FIELDS} FROM scenes WHERE mode = 'model' ORDER BY created_at DESC")]
+            f"""SELECT {FIELDS} FROM scenes WHERE mode = 'model'
+            AND (? IS NULL OR EXISTS (SELECT 1 FROM detections
+                 WHERE scene_id = scenes.id AND class_id = ?))
+            ORDER BY created_at {ordering}, id {ordering}""", (class_id, class_id))
+                if search.casefold() in row["filename"].casefold()]
 
 
 def _load(db, scene_id, include_image):
@@ -70,7 +85,9 @@ def _load(db, scene_id, include_image):
         WHERE scene_id = ? ORDER BY idx
     """, (scene_id,)):
         detections.append(dict(class_id=c, class_name=FRUITS[c][0], confidence=p, xyxy=box))
-    return dict(row, detections=detections, counts=counts(detections))
+    result = dict(row, detections=detections, counts=counts(detections))
+    result["portion"] = json.loads(result["portion"])
+    return result
 
 
 def load(path, scene_id):
@@ -82,7 +99,7 @@ def as_csv(records):
     out = io.StringIO(newline="")
     writer = csv.writer(out, delimiter=";")
     writer.writerow(["id", "created_at", "filename", "width", "height", "detector",
-                     "total", "apple", "banana", "pear", "orange", "detections"])
+                     "total", "apple", "banana", "pear", "orange", "detections", "portion"])
     for record in records:
         objects = record["detections"]
         name = record["filename"]
@@ -91,7 +108,8 @@ def as_csv(records):
             name = "'" + name
         writer.writerow([record["id"], record["created_at"], name, record["width"],
                          record["height"], record["detector"], len(objects),
-                         *counts(objects).values(), json.dumps(objects, allow_nan=False)])
+                         *counts(objects).values(), json.dumps(objects, allow_nan=False),
+                         json.dumps(record.get("portion", {}), allow_nan=False)])
     return out.getvalue().encode("utf-8-sig")
 
 
