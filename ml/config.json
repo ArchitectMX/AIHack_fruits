@@ -1,0 +1,8 @@
+{
+  "model_name": "YOLO11n · дообучена на сбалансированном наборе",
+  "weights": "models/fruit-yolo11n-balanced.pt",
+  "sha256": "fad5adf9c00cfee61f2eb4b1cb2a18b6937b445a635f032e0c0d1cb81764ab90",
+  "imgsz": 640,
+  "confidence_threshold": 0.25,
+  "device": "cpu"
+}

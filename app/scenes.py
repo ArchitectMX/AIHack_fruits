@@ -62,7 +62,9 @@ def analyze(raw, filename, mode):
         detector = "YOLO11n-COCO"
     elif mode == "model":
         from ml.detector import predict
-        detector = "ml.detector"
+        from ml.detector import load_model
+        _, model_config = load_model()
+        detector = model_config.get("model_name", "Модель команды")
     else:
         raise ValueError("Неизвестный режим.")
     predictions = validate(predict(image), *image.size)
