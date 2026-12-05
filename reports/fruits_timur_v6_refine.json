@@ -1,0 +1,74 @@
+{
+  "dataset": "fruits_timur_v6_refine",
+  "images": 121,
+  "model_config": {
+    "model_name": "YOLO11n · целые фрукты v6 + дообучение",
+    "weights": "models/fruit-yolo11n-whole-v6-refine.pt",
+    "sha256": "38c85a9433c720754461feb115841749dd0e0b130e0a0791f91bffde9976244a",
+    "imgsz": 640,
+    "confidence_threshold": 0.25,
+    "device": "cpu",
+    "nms_iou": 0.7,
+    "max_det": 300
+  },
+  "match_iou": 0.5,
+  "nms_iou": 0.7,
+  "max_det": 300,
+  "map_confidence_floor": 0.001,
+  "mAP50": 0.9333414654023808,
+  "mAP50_95": 0.771545477734889,
+  "classes": {
+    "apple": {
+      "tp": 85,
+      "fp": 2,
+      "fn": 6,
+      "precision": 0.9770114942528736,
+      "recall": 0.9340659340659341,
+      "f1": 0.9550561797752809,
+      "count_mae": 0.06611570247933884,
+      "predicted": 87,
+      "labels": 91
+    },
+    "banana": {
+      "tp": 61,
+      "fp": 16,
+      "fn": 8,
+      "precision": 0.7922077922077922,
+      "recall": 0.8840579710144928,
+      "f1": 0.8356164383561644,
+      "count_mae": 0.1652892561983471,
+      "predicted": 77,
+      "labels": 69
+    },
+    "pear": {
+      "tp": 44,
+      "fp": 13,
+      "fn": 5,
+      "precision": 0.7719298245614035,
+      "recall": 0.8979591836734694,
+      "f1": 0.8301886792452831,
+      "count_mae": 0.11570247933884298,
+      "predicted": 57,
+      "labels": 49
+    },
+    "orange": {
+      "tp": 37,
+      "fp": 6,
+      "fn": 3,
+      "precision": 0.8604651162790697,
+      "recall": 0.925,
+      "f1": 0.891566265060241,
+      "count_mae": 0.0743801652892562,
+      "predicted": 43,
+      "labels": 40
+    }
+  },
+  "macro_f1": 0.8781068906092423,
+  "count_mae_per_class": 0.10537190082644628,
+  "count_mae_formula": "sum over N images and 4 classes of abs(predicted_count - labeled_count) / (4*N)",
+  "mean_inference_seconds": 0.036418920826390075,
+  "device": "cpu",
+  "hardware": "arm64",
+  "torch": "2.15.0",
+  "notes": "User-provided own-photo test set. 121 images, 249 labeled fruit instances, six intentionally empty labels. The archive README states 42 images were labeled by a teammate and 79 by Codex; independent manual review of all 79 Codex annotations is not documented, so treat these metrics as preliminary. Visual review shows all six empty scenes contain lemons, which are non-targets by the task; the model incorrectly predicts exactly one pear on each (confidence 0.366–0.915). Not organizer metrics."
+}

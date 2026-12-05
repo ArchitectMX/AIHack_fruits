@@ -14,7 +14,6 @@ from app.scenes import FRUITS, analyze, counts, preview, read_image
 ROOT = Path(__file__).resolve().parents[1]
 MODE = os.getenv("FRUITS_MODE", "model" if (ROOT / "ml/detector.py").exists() else "pretrained")
 DB = Path(os.getenv("FRUITS_DB", store.DEFAULT_DB))
-KCAL = {"apple": (52, 171688), "banana": (89, 173944), "pear": (57, 169118), "orange": (47, 169097)}
 state = st.session_state
 
 
@@ -62,13 +61,8 @@ def result(scene):
     items = []
     for name, title, _ in FRUITS.values():
         n = amounts[name]
-        kcal, fdc = KCAL[name]
-        link = (f'<a href="https://fdc.nal.usda.gov/food-details/{fdc}/nutrients" '
-                f'target="_blank">{kcal} ккал</a>') if n else ""
-        items.append(f'<div class="{"found" if n else "zero"}">{title} <b>{n}</b>{link}</div>')
+        items.append(f'<div class="{"found" if n else "zero"}">{title} <b>{n}</b></div>')
     st.html('<div class="counts">' + "".join(items) + "</div>")
-    if total:
-        st.caption("Калорийность на 100 г по данным USDA.")
 
 
 def clear_upload():
