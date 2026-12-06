@@ -1,0 +1,4406 @@
+[
+  {
+    "filename": "apple_001.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "apple_004.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 1,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "apple_007.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "apple_008.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "apple_009.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "apple_010.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "apple_011.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "apple_012.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "apple_013.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 2,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "apple_014.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "apple_015.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "apple_016.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "apple_017.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 2,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "apple_018.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "apple_019.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "apple_021.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "apple_022.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "apple_023.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "apple_025.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "apple_026.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "apple_027.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "apple_029.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "apple_030.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "apple_031.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "apple_033.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "apple_034.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "apple_035.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "apple_036.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "apple_037.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "apple_039.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "apple_041.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "apple_043.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "apple_044.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "apple_045.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "apple_046.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "apple_047.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "apple_048.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "apple_049.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "apple_050.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 1,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "banana_010.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 3,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "banana_011.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 1,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "banana_012.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 2,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "banana_013.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 2,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "banana_014.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 1,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "banana_015.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 1,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "banana_016.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 2,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "banana_017.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 1,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "banana_018.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 1,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "banana_019.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 1,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "banana_020.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 1,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "banana_021.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 2,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "banana_022.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 2,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "banana_023.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 1,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "banana_024.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 1,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "banana_025.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 1,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "banana_026.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 1,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "banana_027.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 1,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "banana_028.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 1,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "banana_029.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 1,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "banana_030.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 3,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "banana_031.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 1,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "banana_032.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 1,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "banana_033.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 2,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "banana_034.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 2,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "banana_035.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 3,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "banana_036.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 1,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "banana_037.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 1,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "banana_041.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 5,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "banana_043.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 2,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "banana_044.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 1,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "banana_045.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 1,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "banana_046.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 2,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "banana_047.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 1,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "banana_048.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 3,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "banana_049.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 2,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "banana_050.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 3,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "pear_003.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "pear_004.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 1,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "pear_007.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "pear_008.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "pear_009.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "pear_010.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "pear_011.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "pear_012.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "pear_013.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "pear_015.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 1,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "pear_016.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "pear_021.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "pear_023.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "pear_025.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "pear_027.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "pear_028.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "pear_029.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "pear_030.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "pear_031.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "pear_032.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 1,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "pear_033.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "pear_034.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "pear_035.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "pear_036.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "pear_037.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "pear_038.jpg",
+    "ground_truth": {
+      "pear": 2
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 3,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "pear_040.jpg",
+    "ground_truth": {
+      "pear": 3
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 3,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "pear_041.jpg",
+    "ground_truth": {
+      "pear": 3
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 2,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "pear_042.jpg",
+    "ground_truth": {
+      "pear": 3
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 3,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "orange_002.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "orange_003.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "orange_004.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "orange_007.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 1,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "orange_008.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "orange_009.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "orange_011.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "orange_012.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 2,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "orange_014.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "orange_015.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "orange_016.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "orange_017.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "orange_018.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "orange_019.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "orange_020.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "orange_021.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "orange_023.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "orange_024.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "orange_026.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "orange_027.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_44749496c016708d.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_078821d86db99fc9.jpg",
+    "ground_truth": {
+      "apple": 2
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 2,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_86cb54fdd7a6e20b.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_736ed0a3406af6c7.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_8fa79acb97f1b7bb.jpg",
+    "ground_truth": {
+      "apple": 3
+    },
+    "predicted": {
+      "apple": 10,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "openimages_1b8b2f1fc532cc6d.jpg",
+    "ground_truth": {
+      "apple": 2
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_e8ae2612058aa6ee.jpg",
+    "ground_truth": {
+      "apple": 4
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_2fe4f21e409f0a56.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_2b748f85a4fe0eb3.jpg",
+    "ground_truth": {
+      "apple": 4
+    },
+    "predicted": {
+      "apple": 4,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_4f9d3f3c5799a974.jpg",
+    "ground_truth": {
+      "apple": 2
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 2,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_1843a54af7b109e3.jpg",
+    "ground_truth": {
+      "apple": 2
+    },
+    "predicted": {
+      "apple": 2,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_8c7af225915277bb.jpg",
+    "ground_truth": {
+      "apple": 4
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 1,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_3c32f587f2c8cfae.jpg",
+    "ground_truth": {
+      "apple": 3
+    },
+    "predicted": {
+      "apple": 3,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_7ec0563820191541.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_c6d837e74eccd9a0.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_4191193b13f43ec9.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_53912158f0b7dfce.jpg",
+    "ground_truth": {
+      "apple": 2
+    },
+    "predicted": {
+      "apple": 2,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_a741179a0cf5aab0.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "openimages_dd6a32d6f8679f11.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 2,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_62d100326bad961a.jpg",
+    "ground_truth": {
+      "apple": 6
+    },
+    "predicted": {
+      "apple": 6,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_ea253b194255032a.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 1,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_89ed54d428adb296.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 1,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_839a08e17cdbd22b.jpg",
+    "ground_truth": {
+      "banana": 4
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 5,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_7b4c9a7760c55a0c.jpg",
+    "ground_truth": {
+      "banana": 4
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_f7fea5f364e984c0.jpg",
+    "ground_truth": {
+      "banana": 5
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 1,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_db3de568c0408aaa.jpg",
+    "ground_truth": {
+      "banana": 3
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_3c9eccf612faecda.jpg",
+    "ground_truth": {
+      "banana": 2
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_20aed0110df54daa.jpg",
+    "ground_truth": {
+      "banana": 16
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 16,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_c26489dcb67c63d5.jpg",
+    "ground_truth": {
+      "pear": 4
+    },
+    "predicted": {
+      "apple": 2,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_26e3c586f4cb8653.jpg",
+    "ground_truth": {
+      "pear": 2
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 2,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_4fa6d92bb4d4ec22.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_7b1d16b3b24d14a5.jpg",
+    "ground_truth": {
+      "pear": 3
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_5b5482686c6cce77.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_211caaa2803edff4.jpg",
+    "ground_truth": {
+      "pear": 6
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 3
+    }
+  },
+  {
+    "filename": "openimages_eda759462ab87b16.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_27612ebdab64edb5.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_b2b4fde8435b8277.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_38fdcca9be378d95.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_30ab08ede5bbfff9.jpg",
+    "ground_truth": {
+      "pear": 6
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 6
+    }
+  },
+  {
+    "filename": "openimages_27a186e12640b5d6.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_cece28f8545d6af5.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_e9e7fbb00438b4bf.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_579c6a3fe214d0db.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_42f20be38edecce2.jpg",
+    "ground_truth": {
+      "pear": 2
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 2,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_10c3c2ebdf47da71.jpg",
+    "ground_truth": {
+      "pear": 6
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 3,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_621d666570933209.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_cef74fd72d16d204.jpg",
+    "ground_truth": {
+      "pear": 2
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 2,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_6ac0782824334fb5.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_1cd27a201eddfbe9.jpg",
+    "ground_truth": {
+      "pear": 2
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_fc65fa64282ef3b2.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_4d80223ee7949297.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_2699aeff9eb68538.jpg",
+    "ground_truth": {
+      "pear": 2
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_1ab9d9dd747e1661.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_5674e2873e8da356.jpg",
+    "ground_truth": {
+      "orange": 4
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "openimages_ca84a38fc6b6c285.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "openimages_8bedf0673c4850d7.jpg",
+    "ground_truth": {
+      "orange": 4
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 2,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_8e76bad032bd6c51.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "openimages_5eac2a94501b5a0a.jpg",
+    "ground_truth": {
+      "orange": 4
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 2,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_b88d7ed92b910aca.jpg",
+    "ground_truth": {
+      "orange": 4
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "openimages_b3bd76d50711d872.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_6d7f17b17e058de9.jpg",
+    "ground_truth": {
+      "orange": 2
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_96eea8fa32a0b737.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "openimages_1f846aaff9505c67.jpg",
+    "ground_truth": {
+      "orange": 2
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "openimages_a8ff8a7b30e2d957.jpg",
+    "ground_truth": {
+      "orange": 4
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 4
+    }
+  },
+  {
+    "filename": "openimages_95439bcd8a0862f2.jpg",
+    "ground_truth": {
+      "orange": 3
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 2
+    }
+  },
+  {
+    "filename": "dfv16_474950f8c0df3f50.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_026432c458abf39e.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_f235185407e83a08.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_4ea01930ca2d6325.jpg",
+    "ground_truth": {
+      "apple": 2
+    },
+    "predicted": {
+      "apple": 2,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_6c8967cba6895ed8.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_75e44c8acaebd77d.jpg",
+    "ground_truth": {
+      "apple": 3
+    },
+    "predicted": {
+      "apple": 3,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_006687db34ed5938.jpg",
+    "ground_truth": {
+      "apple": 3
+    },
+    "predicted": {
+      "apple": 3,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_a93eabd9220845f4.jpg",
+    "ground_truth": {
+      "apple": 2
+    },
+    "predicted": {
+      "apple": 2,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_f1df39a88d9270a0.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_25811b925768fa45.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_ee300f2a814b3c04.jpg",
+    "ground_truth": {
+      "apple": 3
+    },
+    "predicted": {
+      "apple": 3,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_97b3250c57cbec70.jpg",
+    "ground_truth": {
+      "apple": 4
+    },
+    "predicted": {
+      "apple": 4,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_725c4c281f499723.jpg",
+    "ground_truth": {
+      "apple": 2
+    },
+    "predicted": {
+      "apple": 2,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_406c33bbf6d87516.jpg",
+    "ground_truth": {
+      "apple": 2
+    },
+    "predicted": {
+      "apple": 2,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_ff0c50c9227431c6.jpg",
+    "ground_truth": {
+      "apple": 4
+    },
+    "predicted": {
+      "apple": 4,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_d3da6c27274869b0.jpg",
+    "ground_truth": {
+      "apple": 4
+    },
+    "predicted": {
+      "apple": 4,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_c7ac5d4a6e3e8e24.jpg",
+    "ground_truth": {
+      "apple": 2
+    },
+    "predicted": {
+      "apple": 2,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_6b451ba1b47fa4e9.jpg",
+    "ground_truth": {
+      "apple": 2
+    },
+    "predicted": {
+      "apple": 2,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_52a1354ed7c0aaed.jpg",
+    "ground_truth": {
+      "apple": 3
+    },
+    "predicted": {
+      "apple": 3,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_7af0c617124d4067.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_9aa4e4d74032d3f3.jpg",
+    "ground_truth": {
+      "apple": 4
+    },
+    "predicted": {
+      "apple": 4,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_c26383b94ff481d8.jpg",
+    "ground_truth": {
+      "apple": 2
+    },
+    "predicted": {
+      "apple": 2,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_ea48797b0cc4723f.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_6bb7d9913051cdd5.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 1,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_bab71fade5de7a31.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 1,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_f40d1b594a0537b2.jpg",
+    "ground_truth": {
+      "banana": 2
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 2,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_c207de009cf94235.jpg",
+    "ground_truth": {
+      "banana": 4
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 4,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_2ecdb3edd6bb88d5.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 1,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_dab591875924bb69.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 1,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_1bf0e331b2d34a4f.jpg",
+    "ground_truth": {
+      "banana": 4
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 4,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_f185f636f50d7177.jpg",
+    "ground_truth": {
+      "banana": 4
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 4,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_641cb30e1727b9f0.jpg",
+    "ground_truth": {
+      "banana": 4
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 4,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_db2a589dd29944d1.jpg",
+    "ground_truth": {
+      "banana": 2
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 2,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_25ee92c08fe038d3.jpg",
+    "ground_truth": {
+      "banana": 3
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 3,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_30c8dd4ed18317f7.jpg",
+    "ground_truth": {
+      "banana": 4
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 4,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_42fc7ed75aa9378b.jpg",
+    "ground_truth": {
+      "banana": 2
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 2,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_019105229afb1696.jpg",
+    "ground_truth": {
+      "banana": 4
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 4,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_aaf1ba68e10b61f1.jpg",
+    "ground_truth": {
+      "banana": 3
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 3,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_fed4f008feaa5c63.jpg",
+    "ground_truth": {
+      "banana": 3
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 3,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_4bfb475ebeb24b7e.jpg",
+    "ground_truth": {
+      "banana": 3
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 3,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_70e6eb9960fba3cb.jpg",
+    "ground_truth": {
+      "banana": 4
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 4,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_dcd6e6365c860d63.jpg",
+    "ground_truth": {
+      "pear": 4
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 4,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_001ab0fc4ccb1dbf.jpg",
+    "ground_truth": {
+      "pear": 4
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 4,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_a6d37209f7c082c5.jpg",
+    "ground_truth": {
+      "pear": 2
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 2,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_0934ca93297ae8a1.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_dad6c3f0fa907073.jpg",
+    "ground_truth": {
+      "pear": 2
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 2,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_ff788e317e8531ca.jpg",
+    "ground_truth": {
+      "pear": 4
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 4,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_16fe2b1e130c5e18.jpg",
+    "ground_truth": {
+      "pear": 4
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 4,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_b03cec349d697f42.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_15fd8ec6affd1f04.jpg",
+    "ground_truth": {
+      "pear": 4
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 4,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_92fbcbfc647243f6.jpg",
+    "ground_truth": {
+      "pear": 4
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 4,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_f4ab4bc9866999c3.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_3af995e66482120c.jpg",
+    "ground_truth": {
+      "pear": 4
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 4,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_02f669c0f8037418.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_5037568fa8af223d.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_29153caccf749e3c.jpg",
+    "ground_truth": {
+      "pear": 2
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 2,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_787210e31c6f915c.jpg",
+    "ground_truth": {
+      "pear": 4
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 4,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_771a935e6f69cebe.jpg",
+    "ground_truth": {
+      "pear": 3
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 3,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_681c5aca04b816df.jpg",
+    "ground_truth": {
+      "pear": 4
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 4,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "dfv16_b444f810e67067f0.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "dfv16_c1be93a4e43bc38d.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "dfv16_c1934e5a7f708f72.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "dfv16_bca5137bc3e12b72.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "dfv16_c9230f6bd92bbcb4.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "dfv16_3c6368459a4757b3.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "dfv16_c9dcb76b356f5f06.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "dfv16_f97c82d7b81a033c.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "dfv16_537651c7b0b80868.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "dfv16_1d484c1778b05ff1.jpg",
+    "ground_truth": {
+      "orange": 2
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 2
+    }
+  },
+  {
+    "filename": "dfv16_fe8504b3b4d565fe.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "dfv16_b727a390dfde4338.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "dfv16_d2940c650ebb5990.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "dfv16_59c9cf40e1bd22a1.jpg",
+    "ground_truth": {
+      "orange": 2
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 2
+    }
+  },
+  {
+    "filename": "dfv16_99a12dbc7699e2d9.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "dfv16_5ba09c5f79c86e1a.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "dfv16_567b2b412b04da02.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "dfv16_9915cf9d660d37e2.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "dfv16_c79efe67ad62a58c.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "dfv16_082c9e0f36e7cf80.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "dfv16_6892c8884d0f9067.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "dfv16_cd934ac8a6268c3b.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "dfv16_b18f36ffdead96ac.jpg",
+    "ground_truth": {
+      "orange": 2
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 2
+    }
+  },
+  {
+    "filename": "dfv16_1126832d8731a722.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "dfv16_b073a1cd655d434b.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "dfv16_4f7729184d296c57.jpg",
+    "ground_truth": {
+      "orange": 4
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 4
+    }
+  },
+  {
+    "filename": "dfv16_59a7511a0c85fda1.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "dfv16_1da71a05ba710693.jpg",
+    "ground_truth": {
+      "orange": 2
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 2
+    }
+  },
+  {
+    "filename": "dfv16_94d25883d2ab3809.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "dfv16_6501a59c48ef8ee6.jpg",
+    "ground_truth": {
+      "orange": 4
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 4
+    }
+  },
+  {
+    "filename": "dfv16_fad7445b180188fd.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "dfv16_a185133d3d98bf23.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "dfv16_f0db66b278153eea.jpg",
+    "ground_truth": {
+      "orange": 3
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 3
+    }
+  },
+  {
+    "filename": "dfv16_929bb10f6218ba07.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "dfv16_f4dc50f3b6f3e1da.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "dfv16_416c4517c9cda1fa.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "dfv16_2e30735483e7cd96.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "dfv16_93da8acc183cf1d9.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "aug_noise_dfv16_7af0c617124d4067.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_noise_apple_029.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 2,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_noise_openimages_078821d86db99fc9.jpg",
+    "ground_truth": {
+      "apple": 2
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_noise_dfv16_026432c458abf39e.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_noise_apple_031.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_noise_dfv16_4bfb475ebeb24b7e.jpg",
+    "ground_truth": {
+      "banana": 3
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 3,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_noise_banana_047.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 1,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_noise_openimages_20aed0110df54daa.jpg",
+    "ground_truth": {
+      "banana": 16
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 16,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_noise_dfv16_f185f636f50d7177.jpg",
+    "ground_truth": {
+      "banana": 4
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 4,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_noise_banana_035.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 1,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_noise_dfv16_3af995e66482120c.jpg",
+    "ground_truth": {
+      "pear": 4
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 4,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_noise_pear_027.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_noise_openimages_579c6a3fe214d0db.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_noise_dfv16_dad6c3f0fa907073.jpg",
+    "ground_truth": {
+      "pear": 2
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 2,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_noise_pear_013.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_noise_dfv16_59a7511a0c85fda1.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_noise_orange_023.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_noise_openimages_5eac2a94501b5a0a.jpg",
+    "ground_truth": {
+      "orange": 4
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 2,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_noise_dfv16_c9230f6bd92bbcb4.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "aug_noise_orange_018.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_rotation_apple_027.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_rotation_dfv16_52a1354ed7c0aaed.jpg",
+    "ground_truth": {
+      "apple": 3
+    },
+    "predicted": {
+      "apple": 3,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_rotation_openimages_c6d837e74eccd9a0.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_rotation_openimages_2fe4f21e409f0a56.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_rotation_openimages_44749496c016708d.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_rotation_dfv16_6bb7d9913051cdd5.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 1,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_rotation_dfv16_f40d1b594a0537b2.jpg",
+    "ground_truth": {
+      "banana": 2
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 2,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_rotation_banana_015.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 1,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_rotation_openimages_ea253b194255032a.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 1,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_rotation_banana_017.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 3,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_rotation_openimages_27a186e12640b5d6.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_rotation_openimages_5b5482686c6cce77.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_rotation_pear_016.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_rotation_dfv16_681c5aca04b816df.jpg",
+    "ground_truth": {
+      "pear": 4
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 4,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_rotation_pear_030.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_rotation_orange_008.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_rotation_dfv16_9915cf9d660d37e2.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "aug_rotation_openimages_ca84a38fc6b6c285.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_rotation_openimages_8bedf0673c4850d7.jpg",
+    "ground_truth": {
+      "orange": 4
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 2,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_rotation_orange_003.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "aug_lowlight_openimages_e8ae2612058aa6ee.jpg",
+    "ground_truth": {
+      "apple": 4
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_lowlight_apple_010.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_lowlight_apple_050.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 1,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_lowlight_openimages_4f9d3f3c5799a974.jpg",
+    "ground_truth": {
+      "apple": 2
+    },
+    "predicted": {
+      "apple": 2,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_lowlight_apple_004.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_lowlight_dfv16_019105229afb1696.jpg",
+    "ground_truth": {
+      "banana": 4
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 4,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_lowlight_banana_026.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 1,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_lowlight_banana_024.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_lowlight_banana_027.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 1,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_lowlight_dfv16_70e6eb9960fba3cb.jpg",
+    "ground_truth": {
+      "banana": 4
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 4,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_lowlight_dfv16_dcd6e6365c860d63.jpg",
+    "ground_truth": {
+      "pear": 4
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 4,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_lowlight_openimages_42f20be38edecce2.jpg",
+    "ground_truth": {
+      "pear": 2
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 2,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_lowlight_openimages_cece28f8545d6af5.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_lowlight_pear_012.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_lowlight_dfv16_a6d37209f7c082c5.jpg",
+    "ground_truth": {
+      "pear": 2
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 2,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_lowlight_openimages_8e76bad032bd6c51.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_lowlight_dfv16_b073a1cd655d434b.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "aug_lowlight_dfv16_082c9e0f36e7cf80.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "aug_lowlight_orange_014.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "aug_lowlight_orange_024.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 2,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "aug_spots_apple_001.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_spots_apple_013.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 2,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_spots_dfv16_6c8967cba6895ed8.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_spots_apple_011.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_spots_apple_039.jpg",
+    "ground_truth": {
+      "apple": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_spots_banana_025.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 1,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_spots_banana_046.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 2,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_spots_banana_031.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 2,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_spots_dfv16_db2a589dd29944d1.jpg",
+    "ground_truth": {
+      "banana": 2
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 2,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_spots_banana_037.jpg",
+    "ground_truth": {
+      "banana": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 1,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_spots_openimages_1cd27a201eddfbe9.jpg",
+    "ground_truth": {
+      "pear": 2
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_spots_openimages_b2b4fde8435b8277.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_spots_dfv16_5037568fa8af223d.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_spots_dfv16_02f669c0f8037418.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 1,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_spots_pear_015.jpg",
+    "ground_truth": {
+      "pear": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 1,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_spots_orange_021.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_spots_dfv16_c1934e5a7f708f72.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "aug_spots_orange_011.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 1,
+      "banana": 0,
+      "pear": 0,
+      "orange": 0
+    }
+  },
+  {
+    "filename": "aug_spots_dfv16_fe8504b3b4d565fe.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  },
+  {
+    "filename": "aug_spots_dfv16_b727a390dfde4338.jpg",
+    "ground_truth": {
+      "orange": 1
+    },
+    "predicted": {
+      "apple": 0,
+      "banana": 0,
+      "pear": 0,
+      "orange": 1
+    }
+  }
+]

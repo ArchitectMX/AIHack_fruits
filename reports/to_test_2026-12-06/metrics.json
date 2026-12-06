@@ -1,0 +1,299 @@
+{
+  "model_config": {
+    "model_name": "YOLO11n · целые фрукты v6 + дообучение",
+    "weights": "models/fruit-yolo11n-whole-v6-refine.pt",
+    "sha256": "38c85a9433c720754461feb115841749dd0e0b130e0a0791f91bffde9976244a",
+    "imgsz": 640,
+    "confidence_threshold": 0.45,
+    "device": "cpu",
+    "nms_iou": 0.7,
+    "max_det": 300,
+    "cross_class_nms": true
+  },
+  "annotation_sha256": "c09e18bd015249651243c29e314e30f2c95c75c4097cf7d9ca35d99816dce8a6",
+  "match_iou": 0.5,
+  "map_confidence_floor": 0.001,
+  "map_note": "mAP uses raw class-aware model NMS before additional cross-class post-NMS; operating point uses frozen batch predictions.",
+  "notes": "Official organizer dataset as confirmed by user. No training, threshold search or manual prediction edits. Contains 287 originals and 80 augmented variants. Some sources were used in project training; actual image overlap is not audited. Original/augmented results separated for transparency.",
+  "groups": {
+    "all": {
+      "images": 367,
+      "instances": 626,
+      "classes": {
+        "apple": {
+          "tp": 129,
+          "fp": 32,
+          "fn": 30,
+          "precision": 0.8012422360248447,
+          "recall": 0.8113207547169812,
+          "f1": 0.80625,
+          "count_mae": 0.15803814713896458
+        },
+        "banana": {
+          "tp": 150,
+          "fp": 45,
+          "fn": 21,
+          "precision": 0.7692307692307693,
+          "recall": 0.8771929824561403,
+          "f1": 0.819672131147541,
+          "count_mae": 0.14168937329700274
+        },
+        "pear": {
+          "tp": 124,
+          "fp": 31,
+          "fn": 44,
+          "precision": 0.8,
+          "recall": 0.7380952380952381,
+          "f1": 0.7678018575851393,
+          "count_mae": 0.1771117166212534
+        },
+        "orange": {
+          "tp": 77,
+          "fp": 15,
+          "fn": 51,
+          "precision": 0.8369565217391305,
+          "recall": 0.6015625,
+          "f1": 0.7,
+          "count_mae": 0.17438692098092642
+        }
+      },
+      "macro_f1": 0.7734309971831701,
+      "count_mae_per_class": 0.16280653950953677,
+      "mAP50": 0.7886778922197935,
+      "mAP50_95": 0.637159776304386
+    },
+    "original": {
+      "images": 287,
+      "instances": 492,
+      "classes": {
+        "apple": {
+          "tp": 109,
+          "fp": 25,
+          "fn": 23,
+          "precision": 0.8134328358208955,
+          "recall": 0.8257575757575758,
+          "f1": 0.8195488721804511,
+          "count_mae": 0.1602787456445993
+        },
+        "banana": {
+          "tp": 107,
+          "fp": 35,
+          "fn": 16,
+          "precision": 0.7535211267605634,
+          "recall": 0.8699186991869918,
+          "f1": 0.8075471698113208,
+          "count_mae": 0.156794425087108
+        },
+        "pear": {
+          "tp": 99,
+          "fp": 20,
+          "fn": 36,
+          "precision": 0.8319327731092437,
+          "recall": 0.7333333333333333,
+          "f1": 0.7795275590551181,
+          "count_mae": 0.18815331010452963
+        },
+        "orange": {
+          "tp": 67,
+          "fp": 15,
+          "fn": 35,
+          "precision": 0.8170731707317073,
+          "recall": 0.6568627450980392,
+          "f1": 0.7282608695652174,
+          "count_mae": 0.1672473867595819
+        }
+      },
+      "macro_f1": 0.7837211176530269,
+      "count_mae_per_class": 0.1681184668989547,
+      "mAP50": 0.8188648572125804,
+      "mAP50_95": 0.6881676744269158
+    },
+    "source: Fruit (zyhwp / hbt123-123)": {
+      "images": 160,
+      "instances": 167,
+      "classes": {
+        "apple": {
+          "tp": 39,
+          "fp": 20,
+          "fn": 10,
+          "precision": 0.6610169491525424,
+          "recall": 0.7959183673469388,
+          "f1": 0.7222222222222222,
+          "count_mae": 0.1625
+        },
+        "banana": {
+          "tp": 43,
+          "fp": 40,
+          "fn": 5,
+          "precision": 0.5180722891566265,
+          "recall": 0.8958333333333334,
+          "f1": 0.6564885496183206,
+          "count_mae": 0.23125
+        },
+        "pear": {
+          "tp": 26,
+          "fp": 14,
+          "fn": 16,
+          "precision": 0.65,
+          "recall": 0.6190476190476191,
+          "f1": 0.6341463414634146,
+          "count_mae": 0.1625
+        },
+        "orange": {
+          "tp": 10,
+          "fp": 3,
+          "fn": 18,
+          "precision": 0.7692307692307693,
+          "recall": 0.35714285714285715,
+          "f1": 0.4878048780487805,
+          "count_mae": 0.13125
+        }
+      },
+      "macro_f1": 0.6251654978381845,
+      "count_mae_per_class": 0.171875,
+      "mAP50": 0.6029113128811339,
+      "mAP50_95": 0.3050969045306243
+    },
+    "source: Open Images V7": {
+      "images": 84,
+      "instances": 207,
+      "classes": {
+        "apple": {
+          "tp": 34,
+          "fp": 12,
+          "fn": 20,
+          "precision": 0.7391304347826086,
+          "recall": 0.6296296296296297,
+          "f1": 0.68,
+          "count_mae": 0.38095238095238093
+        },
+        "banana": {
+          "tp": 39,
+          "fp": 3,
+          "fn": 14,
+          "precision": 0.9285714285714286,
+          "recall": 0.7358490566037735,
+          "f1": 0.8210526315789474,
+          "count_mae": 0.17857142857142858
+        },
+        "pear": {
+          "tp": 31,
+          "fp": 16,
+          "fn": 27,
+          "precision": 0.6595744680851063,
+          "recall": 0.5344827586206896,
+          "f1": 0.5904761904761905,
+          "count_mae": 0.4642857142857143
+        },
+        "orange": {
+          "tp": 10,
+          "fp": 12,
+          "fn": 32,
+          "precision": 0.45454545454545453,
+          "recall": 0.23809523809523808,
+          "f1": 0.3125,
+          "count_mae": 0.5
+        }
+      },
+      "macro_f1": 0.6010072055137845,
+      "count_mae_per_class": 0.38095238095238093,
+      "mAP50": 0.5811497184199225,
+      "mAP50_95": 0.45119416508472476
+    },
+    "source: Duhok-FruitVeg16 v1.0": {
+      "images": 123,
+      "instances": 252,
+      "classes": {
+        "apple": {
+          "tp": 56,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "count_mae": 0.0
+        },
+        "banana": {
+          "tp": 68,
+          "fp": 2,
+          "fn": 2,
+          "precision": 0.9714285714285714,
+          "recall": 0.9714285714285714,
+          "f1": 0.9714285714285714,
+          "count_mae": 0.0
+        },
+        "pear": {
+          "tp": 67,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.9852941176470589,
+          "recall": 0.9852941176470589,
+          "f1": 0.9852941176470589,
+          "count_mae": 0.0
+        },
+        "orange": {
+          "tp": 57,
+          "fp": 0,
+          "fn": 1,
+          "precision": 1.0,
+          "recall": 0.9827586206896551,
+          "f1": 0.991304347826087,
+          "count_mae": 0.008130081300813009
+        }
+      },
+      "macro_f1": 0.9870067592254294,
+      "count_mae_per_class": 0.0020325203252032522,
+      "mAP50": 0.9818040506377722,
+      "mAP50_95": 0.9191859180285598
+    },
+    "augmented": {
+      "images": 80,
+      "instances": 134,
+      "classes": {
+        "apple": {
+          "tp": 20,
+          "fp": 7,
+          "fn": 7,
+          "precision": 0.7407407407407407,
+          "recall": 0.7407407407407407,
+          "f1": 0.7407407407407407,
+          "count_mae": 0.15
+        },
+        "banana": {
+          "tp": 43,
+          "fp": 10,
+          "fn": 5,
+          "precision": 0.8113207547169812,
+          "recall": 0.8958333333333334,
+          "f1": 0.8514851485148515,
+          "count_mae": 0.0875
+        },
+        "pear": {
+          "tp": 25,
+          "fp": 11,
+          "fn": 8,
+          "precision": 0.6944444444444444,
+          "recall": 0.7575757575757576,
+          "f1": 0.7246376811594203,
+          "count_mae": 0.1375
+        },
+        "orange": {
+          "tp": 10,
+          "fp": 0,
+          "fn": 16,
+          "precision": 1.0,
+          "recall": 0.38461538461538464,
+          "f1": 0.5555555555555556,
+          "count_mae": 0.2
+        }
+      },
+      "macro_f1": 0.718104781492642,
+      "count_mae_per_class": 0.14375,
+      "mAP50": 0.6685607929572769,
+      "mAP50_95": 0.4363971327854744
+    }
+  },
+  "count_mae_formula": "sum_i sum_c abs(predicted_i,c - labeled_i,c) / (4*N)",
+  "dataset_role": "Official organizer dataset, confirmed by user on 2026-12-06",
+  "archive_sha256": "3ccc4bfd3a69dc9297803b968a944ad1a87de146958fc19d4e58a720b3a00020"
+}
